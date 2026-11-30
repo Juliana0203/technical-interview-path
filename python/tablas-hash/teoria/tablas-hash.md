@@ -1,4 +1,4 @@
-# Guía Definitiva de Tablas Hash (Hash Maps)
+# Tablas hash (Hash Tables y Hash Maps) en Python
 
 Una **Tabla Hash** (conocida como `dict` en Python, `HashMap` en Java o `Dictionary` en C#) es una estructura de datos fundamental que almacena información en formato de **Pares Clave-Valor (Key-Value)**. Es una de las herramientas más potentes en ciencias de la computación debido a su velocidad para recuperar información.
 

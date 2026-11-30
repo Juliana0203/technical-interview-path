@@ -1,4 +1,4 @@
-# Teoría y Guía de Notación Big O
+# Complejidad algorítmica y notación Big O en Python
 
 Un **algoritmo** es un conjunto de instrucciones bien definidas para resolver un problema en específico. Debido a que hay varias maneras de resolver un problema, debe haber una manera de evaluar estas soluciones o algoritmos en términos de rendimiento y eficiencia. 
 

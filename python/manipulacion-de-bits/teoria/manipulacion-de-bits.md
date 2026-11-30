@@ -1,4 +1,4 @@
-# Manipulación de Bits (Bitwise Operations y Máscaras en Python)
+# Manipulación de bits (Bit Manipulation, Bitwise Operations y máscaras) en Python
 
 - **Fecha de generación:** 2026-11-30
 - **Lenguaje principal:** Python

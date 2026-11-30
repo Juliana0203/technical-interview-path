@@ -1,4 +1,4 @@
-# Two Pointers y Sliding Window en Python
+# Dos punteros y ventana deslizante (Two Pointers y Sliding Window) en Python
 
 - **Fecha de generación:** 2026-11-30
 - **Lenguaje principal:** Python

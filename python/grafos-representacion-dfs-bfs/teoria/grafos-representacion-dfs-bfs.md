@@ -1,4 +1,4 @@
-# Grafos: representación, BFS y DFS
+# Grafos (Graphs) en Python: representación, BFS y DFS
 
 ## Definición y memoria
 

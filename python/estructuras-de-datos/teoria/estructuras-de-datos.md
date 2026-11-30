@@ -1,4 +1,4 @@
-# Guía de Estructuras de Datos
+# Estructuras de datos (Data Structures) en Python
 
 Las estructuras de datos son formas especializadas de organizar, gestionar y almacenar datos en la memoria de un computador de manera eficiente, permitiendo realizar operaciones de búsqueda, inserción y eliminación con el menor costo posible.
 

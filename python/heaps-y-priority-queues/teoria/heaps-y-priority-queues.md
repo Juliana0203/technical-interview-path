@@ -1,4 +1,4 @@
-# Heaps y colas de prioridad
+# Montículos y colas de prioridad (Heaps y Priority Queues) en Python
 
 ## Definición y memoria
 

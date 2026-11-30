@@ -1,4 +1,4 @@
-# Guía Completa de Pilas (Stacks) y Colas (Queues)
+# Pilas y colas (Stacks y Queues) en Python
 
 Las **Pilas** y **Colas** son estructuras de datos lineales fundamentales que imponen restricciones específicas sobre cómo se pueden insertar y extraer los elementos. A diferencia de los arrays o listas genéricas, no puedes acceder a cualquier elemento de forma arbitraria; solo puedes interactuar con los extremos de la estructura.
 

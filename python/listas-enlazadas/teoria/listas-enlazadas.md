@@ -1,4 +1,4 @@
-# Guía Completa de Métodos y Funciones de una Lista Enlazada (Linked List)
+# Listas enlazadas (Linked Lists) en Python
 
 Una **Lista Enlazada** es una estructura de datos lineal compuesta por una cadena de **Nodos**. A diferencia de los vectores dinámicos (que usan memoria contigua), cada nodo contiene un valor de datos y un puntero que referencia al siguiente nodo. Esto permite inserciones y eliminaciones muy eficientes sin necesidad de desplazar bloques enteros de memoria.
 

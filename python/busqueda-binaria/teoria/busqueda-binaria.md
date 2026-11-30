@@ -1,4 +1,4 @@
-# Guía Definitiva de Búsqueda Binaria (Binary Search)
+# Búsqueda binaria (Binary Search) en Python
 
 La **Búsqueda Binaria** es uno de los algoritmos más eficientes y elegantes en ciencias de la computación. Permite encontrar la posición de un valor objetivo dentro de un **arreglo previamente ordenado**.
 

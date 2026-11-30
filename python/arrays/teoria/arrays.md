@@ -1,4 +1,4 @@
-# Guía Completa de Métodos y Funciones de un Array
+# Arreglos y vectores dinámicos (Arrays y Dynamic Arrays) en Python
 
 Un vector dinámico es una estructura de datos lineal que gestiona un bloque de memoria contigua y se redimensiona automáticamente cuando supera su capacidad máxima. A continuación, se detallan cada una de las funciones y operaciones fundamentales que componen su arquitectura.
 

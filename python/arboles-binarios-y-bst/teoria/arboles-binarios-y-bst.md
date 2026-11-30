@@ -1,4 +1,4 @@
-# Árboles binarios y árboles binarios de búsqueda
+# Árboles binarios y de búsqueda (Binary Trees y BST) en Python
 
 ## Definición y memoria
 

@@ -1,4 +1,4 @@
-# Conjuntos en Python
+# Conjuntos (Sets) en Python
 
 ## Definición y funcionamiento
 
