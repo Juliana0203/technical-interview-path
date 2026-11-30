@@ -19,7 +19,7 @@ En términos matemáticos, describe el límite de una función cuando los argume
 ## Gráfico de complejidad
 El gráfico Big O es una notación asintótica que se usa para expresar la complejidad d eun algoritmo o su rendimiento en función del tamaño de entrada. Esto ayuda a los programadores a identificar y compreder completamente el peor de los casos y el tiempo de ejecución o la memoria requeria de un algoritmo.
 
-En el pdf **big-o-cheatsheet** se encuentra la gráfica ilustrada.
+En el PDF [big-o-cheatsheet](../recursos/big-o-cheatsheet.pdf) se encuentra la gráfica ilustrada.
 
 
 ## Las Órdenes de Complejidad Comunes (De mejor a peor)

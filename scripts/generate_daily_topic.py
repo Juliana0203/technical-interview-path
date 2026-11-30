@@ -41,10 +41,9 @@ def main():
         print("No hay temas pendientes en la cola; se generó registro de mantenimiento.")
         return
 
-    topic_dir = ROOT / next_topic["slug"]
+    topic_dir = ROOT / "python" / next_topic["slug"]
     (topic_dir / "teoria").mkdir(parents=True, exist_ok=True)
-    (topic_dir / "python").mkdir(parents=True, exist_ok=True)
-    (topic_dir / "leetcode").mkdir(parents=True, exist_ok=True)
+    (topic_dir / "ejercicios").mkdir(parents=True, exist_ok=True)
 
     theory_path = topic_dir / "teoria" / f"{next_topic['slug']}.md"
     if not theory_path.exists():
@@ -56,7 +55,7 @@ def main():
             encoding="utf-8",
         )
 
-    py_path = topic_dir / "python" / f"{next_topic['slug']}.py"
+    py_path = topic_dir / f"{next_topic['slug']}.py"
     if not py_path.exists():
         py_path.write_text(
             f'"""Implementación desde cero y patrones en Python para {next_topic["title"]}."""\n\n\n'
@@ -67,7 +66,7 @@ def main():
             encoding="utf-8",
         )
 
-    lc_path = topic_dir / "leetcode" / f"{next_topic['slug']}_leetcode.py"
+    lc_path = topic_dir / "ejercicios" / f"{next_topic['slug']}_leetcode.py"
     if not lc_path.exists():
         lc_path.write_text(
             f'"""Soluciones óptimas de LeetCode en Python para {next_topic["title"]}."""\n\n\n'
@@ -88,8 +87,8 @@ def main():
     log_path = LOGS_DIR / f"avance-{today}.md"
     log_path.write_text(
         f"# Avance diario — {today}\n\n"
-        f"- **Tema inicializado:** {next_topic['title']} (`{next_topic['slug']}/`)\n"
-        f"- **Enfoque:** 100% Python (`teoria/`, `python/` y `leetcode/`).\n",
+        f"- **Tema inicializado:** {next_topic['title']} (`python/{next_topic['slug']}/`)\n"
+        f"- **Enfoque:** 100% Python (`teoria/`, implementación y `ejercicios/`).\n",
         encoding="utf-8",
     )
     print(f"Tema generado: {next_topic['title']}")
