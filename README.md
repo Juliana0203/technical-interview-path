@@ -1,28 +1,22 @@
-# 🚀 Engineering Career & Technical Interview Mastery
+# 🐍 Estructuras de Datos y Algoritmos en Python
 
-¡Bienvenida a mi repositorio de preparación técnica! Este espacio documenta mi camino, proyectos y evolución en Ciencias de la Computación, Algoritmos y Desarrollo de Software. 
+Repositorio de estudio estructurado, modular y práctico sobre **estructuras de datos, algoritmos y patrones de resolución de problemas** en **Python**.
 
-Mi ruta está basada en el currículo de ingeniería de sistemas y el popular plan de estudio [coding-interview-university](https://github.com/jwasham/coding-interview-university), complementado con práctica constante en Python [practice-python](https://github.com/jwasham/practice-python) y arquitectura de software en Java.
+Está pensado como una guía de referencia para **estudiantes universitarios** que estén cursando materias de algoritmos y estructuras de datos o preparándose para **entrevistas técnicas de ingeniería de software**.
 
----
-
-## 🛠️ Stack Tecnológico y Enfoque
-
-Para mantener un perfil técnico versátil y competitivo, divido mi enfoque en dos pilares fundamentales:
-1. **Python:** Utilizado exclusivamente para la resolución de retos algorítmicos en LeetCode, optimización de estructuras de datos y lógica matemática.
-2. **Java:** Utilizado para la ingeniería de software, principios de diseño (SOLID), patrones y desarrollo backend/estructuras orientadas a objetos.
+La ruta está basada en [coding-interview-university](https://github.com/jwasham/coding-interview-university) y se complementa con la práctica de [practice-python](https://github.com/jwasham/practice-python).
 
 ---
 
-## 📂 Estructura del Repositorio
+## 🎯 ¿Qué encontrarás en cada tema?
 
-Los materiales de Python están organizados por tema:
+Los materiales se organizan por tema dentro de `python/`. La estructura habitual facilita encontrar la teoría, el código y los ejercicios:
 
 ```text
 python/
 └── <tema>/
-    ├── teoria/<tema>.md          # Guía del tema, cuando existe
-    ├── <tema>.py                 # Implementación, cuando existe
+    ├── teoria/<tema>.md          # Explicación, complejidad y casos importantes
+    ├── <tema>.py                 # Implementación en Python
     ├── ejercicios/               # Problemas de práctica *_leetcode.py
     ├── ejemplos/                 # Fragmentos demostrativos adicionales
     └── recursos/                 # Material complementario
@@ -30,6 +24,86 @@ python/
 
 Las carpetas `ejemplos/` y `recursos/` aparecen solo cuando hay material de ese tipo. No todos los temas tienen todavía una guía completa, implementación o ejercicios; los fragmentos de ejemplo no sustituyen una implementación desde cero.
 Los materiales anteriores se han conservado: su contenido, formato y soluciones aún pueden requerir revisión para cumplir todos los estándares del repositorio.
+
+## 🧭 Cómo usar este repositorio
+
+- **Para estudiar:** empieza por la guía de teoría y revisa sus ejemplos, complejidades y casos borde; después consulta la implementación.
+- **Para entrevistas:** intenta resolver los ejercicios de `ejercicios/` por tu cuenta y compara tu solución con las implementaciones disponibles.
+- **Para practicar localmente en Windows:**
+
+  ```powershell
+  git clone https://github.com/Juliana0203/technical-interview-path.git
+  cd technical-interview-path
+  python python\manipulacion-de-bits\manipulacion-de-bits.py
+  python -m unittest discover -s tests -v
+  ```
+
+  En macOS o Linux, reemplaza las barras invertidas de la ruta por `/`.
+
+## 🗺️ Mapa de estudio
+
+**Disponible** indica que ya hay material de estudio; no implica que todos sus archivos cumplan todavía el formato completo. **Completado** identifica los temas desarrollados; **pendiente** indica que aún falta abordarlos como tema de la ruta. El detalle y los enlaces a archivos están en el [índice de estudio](#índice-de-estudio-de-python).
+
+### Fase 1: Fundamentos y estructuras lineales
+
+| # | Tema | Estado |
+|---:|---|---|
+| 01 | [Notación Big O y complejidad](python/complejidad-algoritmica/) | Disponible |
+| 02 | [Arrays y vectores dinámicos](python/arrays/) | Disponible |
+| 03 | [Listas enlazadas](python/listas-enlazadas/) | Disponible |
+| 04 | [Pilas y colas](python/pilas-y-colas/) | Disponible |
+| 05 | [Tablas hash](python/tablas-hash/) y [conjuntos](python/conjuntos/) | Disponible |
+| 06 | [Búsqueda binaria](python/busqueda-binaria/) | Disponible |
+
+### Fase 2: Bits y patrones sobre arreglos
+
+| # | Tema | Estado |
+|---:|---|---|
+| 07 | [Manipulación de bits](python/manipulacion-de-bits/) | Completado |
+| 08 | [Two Pointers y Sliding Window](python/two-pointers-y-sliding-window/) | Completado |
+| 09 | Prefix Sum y arreglos de diferencia | Pendiente |
+| 10 | Búsqueda binaria en el espacio de respuestas | Pendiente |
+| 11 | Monotonic Stack y Monotonic Queue | Pendiente |
+
+### Fase 3: Árboles, heaps y ordenamiento
+
+| # | Tema | Estado |
+|---:|---|---|
+| 12 | [Árboles binarios y BST](python/arboles-binarios-y-bst/) | Completado |
+| 13 | Recorridos en árboles: DFS y BFS | Pendiente |
+| 14 | Árboles balanceados y validación | Pendiente |
+| 15 | [Heaps y colas de prioridad](python/heaps-y-priority-queues/) | Completado |
+| 16 | Algoritmos de ordenamiento clásicos | Pendiente |
+| 17 | Quickselect y problemas Top-K | Pendiente |
+| 18 | Intervalos y Sweep Line | Pendiente |
+
+### Fase 4: Grafos, tries y recursividad
+
+| # | Tema | Estado |
+|---:|---|---|
+| 19 | [Grafos: representación, BFS y DFS](python/grafos-representacion-dfs-bfs/) | Completado |
+| 20 | Detección de ciclos y grafos bipartitos | Pendiente |
+| 21 | Orden topológico | Pendiente |
+| 22 | Union-Find | Pendiente |
+| 23 | Caminos más cortos | Pendiente |
+| 24 | Árbol de expansión mínima | Pendiente |
+| 25 | Tries | Pendiente |
+| 26 | Strings y hashing | Pendiente |
+| 27 | Recursividad y memoización | Pendiente |
+| 28 | Backtracking y combinatoria | Pendiente |
+
+### Fase 5: Programación dinámica y estructuras avanzadas
+
+| # | Tema | Estado |
+|---:|---|---|
+| 29 | Programación dinámica 1D | Pendiente |
+| 30 | Programación dinámica: Knapsack | Pendiente |
+| 31 | Programación dinámica 2D: grids y strings | Pendiente |
+| 32 | Programación dinámica sobre árboles | Pendiente |
+| 33 | Algoritmos voraces (Greedy) | Pendiente |
+| 34 | Matemática y teoría de números | Pendiente |
+| 35 | Fenwick Tree | Pendiente |
+| 36 | Segment Tree | Pendiente |
 
 ## Índice de estudio de Python
 
@@ -85,3 +159,26 @@ Los materiales anteriores se han conservado: su contenido, formato y soluciones 
 - Ejercicios: [344 — Reverse String](python/two-pointers-y-sliding-window/ejercicios/reverse-string_leetcode.py), [167 — Two Sum II](python/two-pointers-y-sliding-window/ejercicios/two-sum-ii_leetcode.py), [3 — Longest Substring Without Repeating Characters](python/two-pointers-y-sliding-window/ejercicios/longest-substring-without-repeating-characters_leetcode.py), [209 — Minimum Size Subarray Sum](python/two-pointers-y-sliding-window/ejercicios/minimum-size-subarray-sum_leetcode.py).
 
 El [generador de temas](scripts/generate_daily_topic.py) crea bases iniciales bajo `python/<tema>/` y conserva los archivos existentes. Su registro de progreso indica temas **inicializados**, no garantiza que el contenido generado esté completo.
+
+## 🧠 Guía rápida de patrones
+
+Las complejidades son orientativas: dependen de las condiciones del problema y de la implementación.
+
+| Si el problema pide... | Patrón sugerido | Complejidad típica |
+|---|---|---|
+| Buscar en datos ordenados | Búsqueda binaria | `O(log n)` con acceso aleatorio |
+| Subarreglos o subcadenas contiguas | Sliding Window | `O(n)` cuando se puede actualizar la ventana eficientemente |
+| Buscar un par en un arreglo ordenado | Two Pointers | `O(n)` |
+| Siguiente elemento mayor o menor | Monotonic Stack | `O(n)` |
+| Los `k` elementos más grandes o pequeños | Heap | `O(n log k)` para un heap de tamaño `k` |
+| Camino más corto sin pesos | BFS | `O(V + E)` |
+| Camino más corto con pesos no negativos | Dijkstra con heap | `O((V + E) log V)` con las implementaciones habituales |
+| Componentes conexas | DFS/BFS o Union-Find | DFS/BFS: `O(V + E)`; Union-Find: `O((V + E) α(V))` amortizado |
+| Combinaciones o permutaciones | Backtracking | Depende de la salida; por ejemplo, `O(2ⁿ)` o `O(n!)` |
+| Optimización con subproblemas repetidos | Programación dinámica | Depende del número de estados y transiciones |
+
+## 🤝 Contribuciones
+
+1. Haz un *fork* del repositorio.
+2. Organiza los archivos según la estructura del tema: `teoria/`, implementación Python y `ejercicios/`.
+3. Abre un *pull request* explicando los cambios, sus complejidades y las pruebas realizadas.
