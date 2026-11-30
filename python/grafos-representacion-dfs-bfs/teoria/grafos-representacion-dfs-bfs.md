@@ -1,6 +1,10 @@
 # Grafos (Graphs) en Python: representación, BFS y DFS
 
-## Definición y memoria
+**Idea central:** Un grafo representa elementos y conexiones para explorar
+redes con BFS o DFS. En Python, los recorridos cuestan O(V + E) esperados
+con listas de adyacencia y hashing eficiente.
+
+## Definición y memoria de grafos en Python
 
 Un grafo conecta vértices mediante aristas, como ciudades unidas por carreteras.
 Puede ser dirigido o no dirigido, y sus aristas pueden tener pesos. La
@@ -9,7 +13,7 @@ conjuntos de vecinos para un grafo no dirigido y sin pesos. Almacena `O(V + E)`
 referencias; una matriz de adyacencia necesita `O(V²)` espacio, incluso con
 pocas aristas.
 
-## Operaciones y complejidad
+## Operaciones y complejidad de grafos, BFS y DFS en Python
 
 Con `V` vértices y `E` aristas alcanzables en un recorrido, suponiendo operaciones
 hash esperadas constantes:
@@ -25,7 +29,7 @@ hash esperadas constantes:
 Las cotas de peor caso reflejan que los diccionarios y conjuntos pueden sufrir
 colisiones; las habituales de `O(V + E)` suponen hashing eficiente.
 
-## Paso a paso y casos borde
+## BFS, DFS y casos borde de grafos en Python
 
 1. **Vértices y aristas:** `add_vertex` evita duplicados; `add_edge` crea los
    extremos si no existen y registra la conexión en ambos sentidos. Una
@@ -47,14 +51,14 @@ A -- B -- C    D
 BFS desde A visita A, B y C; D está desconectado.
 ```
 
-## Cuándo usar y cuándo evitar
+## Cuándo usar grafos, BFS o DFS en Python
 
 Usa listas de adyacencia en redes dispersas y BFS para distancias sin pesos.
 DFS es útil para explorar componentes. Si la red es muy densa y se consultan
 aristas entre pares constantemente, una matriz puede ser conveniente. BFS no
 resuelve directamente caminos mínimos con pesos arbitrarios.
 
-## Representación visual
+## Representación visual de BFS y DFS en grafos de Python
 
 Como al recorrer estaciones conectadas, BFS explora por cercanía y DFS sigue
 un camino antes de regresar. Con vecinos procesados en orden alfabético:
@@ -73,7 +77,7 @@ DFS desde A: A -> B -> D -> C   (profundiza primero)
 Es un orden posible: en el módulo local los vecinos se guardan en conjuntos y
 su orden de recorrido no está garantizado.
 
-## Trampas comunes y casos borde
+## Trampas y casos borde de grafos en Python
 
 - **Olvidar los visitados:** un ciclo puede repetir nodos indefinidamente;
   marca cada vértice al descubrirlo.
@@ -84,8 +88,17 @@ su orden de recorrido no está garantizado.
 - **Aplicar BFS común a pesos arbitrarios:** minimiza el número de aristas,
   no necesariamente el peso; elige un algoritmo adecuado a los pesos.
 
-## Aplicaciones en la vida real y sistemas
+## Aplicaciones de grafos en Python y sistemas
 
 - Modelar rutas entre estaciones y buscar trayectos con menos conexiones.
 - Detectar dependencias entre paquetes o servicios.
 - Explorar relaciones entre usuarios o componentes de una red.
+
+## Preguntas de entrevista sobre grafos en Python
+
+- **¿En qué se diferencian BFS y DFS?** BFS explora por niveles con una cola;
+  DFS profundiza antes de volver atrás, usando una pila o recursión.
+- **¿BFS encuentra el camino más corto?** Sí, en número de aristas de un
+  grafo sin pesos; no necesariamente con pesos arbitrarios.
+- **¿Por qué registrar vértices visitados?** Para evitar repetir trabajo o
+  recorrer ciclos indefinidamente.

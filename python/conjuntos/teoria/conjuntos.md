@@ -1,6 +1,10 @@
 # Conjuntos (Sets) en Python
 
-## Definición y funcionamiento
+**Idea central:** Un conjunto almacena valores únicos y permite comprobar su
+pertenencia o eliminar duplicados. En Python, la búsqueda suele costar O(1)
+en promedio y puede llegar a O(n) con muchas colisiones.
+
+## Definición y funcionamiento de conjuntos en Python
 
 Un conjunto guarda elementos únicos, como una caja que rechaza tarjetas repetidas.
 El orden de recorrido no es una propiedad que debas usar como criterio de
@@ -9,7 +13,7 @@ almacenan. El `set` de Python es una tabla hash; el [conjunto educativo](../conj
 utiliza cubetas con listas para resolver colisiones y guarda solo enteros.
 Cada cubeta contiene referencias a los objetos, no necesariamente datos contiguos.
 
-## Operaciones y complejidad
+## Operaciones y complejidad de conjuntos en Python
 
 Para `n` elementos, hash y comparación de costo constante y buena distribución:
 
@@ -24,7 +28,7 @@ Para `n` elementos, hash y comparación de costo constante y buena distribución
 El costo del hash de un objeto grande también debe tenerse en cuenta. Si muchas
 claves caen en la misma cubeta, se busca secuencialmente.
 
-## Paso a paso y casos borde
+## Operaciones y casos borde de conjuntos en Python
 
 1. **Buscar:** calcula `hash(valor) % capacidad` y compara los elementos de la cubeta.
 2. **Añadir:** primero comprueba si ya existe; si existe devuelve `False`. Si
@@ -42,13 +46,13 @@ assert a & b == {2}
 assert a | b == {1, 2, 3}
 ```
 
-## Cuándo usar y cuándo evitar
+## Cuándo usar o evitar conjuntos en Python
 
 Úsalo para detectar duplicados y consultas de pertenencia frecuentes. Si
 necesitas conservar duplicados usa una lista o un contador; si requieres pares
 clave-valor usa `dict`, y si necesitas orden explícito usa una lista ordenada.
 
-## Representación visual
+## Representación visual de conjuntos en Python
 
 Como una caja que rechaza tarjetas repetidas, el conjunto conserva un solo
 ejemplar de cada valor. En el conjunto educativo, valores con el mismo índice
@@ -61,7 +65,7 @@ capacidad = 8; índice = hash(valor) % 8
 1  -> cubeta 1: [1, 9]   <- duplicado, no se añade
 ```
 
-## Trampas comunes y casos borde
+## Trampas y casos borde de conjuntos en Python
 
 - **Esperar duplicados:** `set` conserva valores únicos; usa una lista o
   `collections.Counter` si importan las repeticiones.
@@ -72,8 +76,17 @@ capacidad = 8; índice = hash(valor) % 8
 - **Eliminar un valor ausente:** `remove` lanza `KeyError`; comprueba su
   presencia o usa `discard` en el `set` integrado.
 
-## Aplicaciones en la vida real y sistemas
+## Aplicaciones de conjuntos en Python y sistemas
 
 - Deduplicar identificadores recibidos desde varias fuentes.
 - Registrar páginas o nodos ya visitados durante una búsqueda.
 - Comparar permisos requeridos y permisos disponibles mediante intersección.
+
+## Preguntas de entrevista sobre conjuntos en Python
+
+- **¿Un conjunto conserva duplicados?** No; añadir un valor existente no
+  aumenta su tamaño.
+- **¿Qué puede almacenarse en un `set`?** Elementos hashables cuyo hash
+  permanezca estable; una lista mutable no es hashable.
+- **¿Cómo se tratan los valores ausentes al eliminar?** `set.remove` lanza
+  `KeyError`; `set.discard` no lo hace.

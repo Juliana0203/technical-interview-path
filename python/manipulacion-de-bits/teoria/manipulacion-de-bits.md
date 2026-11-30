@@ -1,10 +1,14 @@
 # Manipulación de bits (Bit Manipulation, Bitwise Operations y máscaras) en Python
 
+**Idea central:** La manipulación de bits usa operaciones sobre enteros para
+consultar o modificar indicadores y máscaras. En Python, AND, OR y XOR cuestan
+O(B) para enteros de B dígitos internos; con ancho fijo se modelan como O(1).
+
 - **Fecha de generación:** 2026-11-30
 - **Lenguaje principal:** Python
 - **Estado:** Tema completado
 
-## Definición y funcionamiento interno
+## Definición y operadores bit a bit en Python
 
 La manipulación de bits representa y transforma valores enteros mediante sus bits. Cada posición binaria representa una potencia de dos: el bit menos significativo tiene peso `2⁰`, el siguiente `2¹`, y así sucesivamente. Las operaciones bit a bit trabajan sobre las representaciones binarias de sus operandos.
 
@@ -26,7 +30,7 @@ mascara_32_bits = (1 << 32) - 1
 unsigned = valor & mascara_32_bits
 ```
 
-### Máscaras
+### Máscaras de bits en Python
 
 Una máscara es un entero cuyos bits seleccionados representan estados, permisos o características. Para la posición `i`, se construye con `1 << i`:
 
@@ -40,7 +44,7 @@ alternado = valor ^ bit
 
 Las máscaras permiten guardar varios indicadores en un solo entero. Por ejemplo, se pueden combinar permisos con OR y comprobar varios de una vez con AND. También son útiles para representar subconjuntos cuando cada elemento tiene asignada una posición.
 
-## Tabla de operaciones y complejidad
+## Operaciones y complejidad de bits en Python
 
 Sea `B` la cantidad de dígitos internos necesarios para representar el entero (proporcional a su cantidad de bits). Para una palabra de tamaño fijo, las operaciones bit a bit se suelen considerar `O(1)`; en Python, los enteros grandes hacen que su costo y almacenamiento dependan de `B`.
 
@@ -56,9 +60,9 @@ Sea `B` la cantidad de dígitos internos necesarios para representar el entero (
 
 Aquí `I` es el número de dígitos internos necesarios para la máscara `1 << i` y `P` es el número de bits activos. Cada iteración de Kernighan realiza operaciones de hasta `O(B)` sobre enteros arbitrariamente grandes; como `P` puede ser proporcional a `B`, el peor caso es `O(B²)`. Si se supone una palabra de ancho fijo, cada operación es constante y el conteo toma `O(P)` iteraciones. El espacio de los enteros temporales también crece con su tamaño.
 
-## Operaciones clave paso a paso
+## Manipulación de bits paso a paso en Python
 
-### Consultar, establecer, limpiar y alternar un bit
+### Consultar, establecer, limpiar y alternar un bit en Python
 
 Para consultar el bit `i`, se desplaza el valor `i` posiciones a la derecha y se conserva el último bit con `& 1`. Para establecerlo, se combina con `1 << i` usando OR. Para limpiarlo se usa AND con el complemento de esa máscara; para alternarlo se usa XOR.
 
@@ -74,19 +78,19 @@ toggle_value = value ^ (1 << index)# 0b1000
 
 Se permiten índices desde cero. En la implementación de este tema, un índice negativo genera `ValueError`. Los valores negativos sí se pueden consultar y modificar siguiendo la semántica de enteros de Python; para limitar el resultado a un ancho fijo, se debe aplicar una máscara de ancho.
 
-### Comprobar una potencia de dos
+### Comprobar una potencia de dos con bits en Python
 
 Una potencia positiva de dos tiene un solo bit activo. Si se resta uno, ese bit se vuelve cero y todos los bits menos significativos se vuelven uno. Por eso, `n & (n - 1)` vale cero únicamente para potencias positivas de dos. El control `n > 0` es necesario porque cero no es una potencia de dos.
 
-### Contar bits activos con Kernighan
+### Contar bits activos con Kernighan en Python
 
 La operación `n & (n - 1)` elimina el bit activo menos significativo. Se repite hasta que `n` es cero y se cuenta cada iteración. El método funciona para enteros no negativos; para negativos se necesitaría fijar primero un ancho, porque su representación de signo se extiende indefinidamente.
 
-### Máscaras de ancho fijo
+### Máscaras de bits de ancho fijo en Python
 
 Para un ancho `w > 0`, `(1 << w) - 1` contiene `w` bits activos. Aplicar `value & mask` conserva los `w` bits menos significativos y produce la representación sin signo del valor módulo `2ʷ`. Esto es especialmente importante al simular operaciones de 32 bits en Python.
 
-## Cuándo usar bits y cuándo evitarlos
+## Cuándo usar o evitar bits en Python
 
 **Úsalos cuando:**
 
@@ -104,7 +108,7 @@ Para un ancho `w > 0`, `(1 << w) - 1` contiene `w` bits activos. Aplicar `value 
 
 Para un número pequeño de indicadores, un `set` o un `dict` puede ser más legible. Las máscaras suelen convenir cuando los estados son pocos, discretos y tienen posiciones estables.
 
-## Patrones frecuentes de entrevista
+## Patrones de bits frecuentes en entrevistas de Python
 
 - **XOR para cancelar duplicados:** `x ^ x == 0` y `x ^ 0 == x`; el orden de los operandos no importa.
 - **Eliminar el bit activo menos significativo:** `n & (n - 1)`.
@@ -113,7 +117,7 @@ Para un número pequeño de indicadores, un `set` o un `dict` puede ser más leg
 - **Enumerar submáscaras no vacías:** iniciar en `sub = mask` y actualizar `sub = (sub - 1) & mask` hasta llegar a cero. El costo total es `O(2ᵐ)` para una máscara con `m` bits activos.
 - **Representar un subconjunto:** asignar cada elemento a una posición y activar su bit en una máscara.
 
-## Errores comunes
+## Errores comunes de manipulación de bits en Python
 
 1. Olvidar que `~x` no invierte un ancho fijo: en Python, `~5` es `-6`.
 2. No validar que un índice o ancho sea no negativo o positivo, según corresponda.
@@ -122,7 +126,7 @@ Para un número pequeño de indicadores, un `set` o un `dict` puede ser más leg
 5. Confundir XOR (`^`) con exponenciación: en Python, `^` es XOR y `**` es potencia.
 6. Desplazar por una cantidad negativa, lo cual genera `ValueError`.
 
-## Representación visual
+## Representación visual de máscaras de bits en Python
 
 Una máscara funciona como una plantilla que deja pasar solo las casillas
 marcadas. Para consultar el bit 1 de `0b1010`:
@@ -134,7 +138,7 @@ Máscara:        0 0 1 0    1 << 1
 AND:            0 0 1 0    resultado distinto de cero: bit activo
 ```
 
-## Trampas comunes y casos borde
+## Trampas y casos borde de bits en Python
 
 Para evitar los errores enumerados arriba:
 
@@ -147,9 +151,18 @@ Para evitar los errores enumerados arriba:
 - **Operadores y precedencia:** `^` es XOR, no potencia (`**`); usa paréntesis
   explícitos, por ejemplo `(valor & mascara) == mascara`.
 
-## Aplicaciones en la vida real y sistemas
+## Aplicaciones de bits en Python y sistemas
 
 - Guardar y comprobar permisos representados como indicadores binarios.
 - Interpretar campos de protocolos y formatos binarios de ancho definido.
 - Representar subconjuntos pequeños en algoritmos de búsqueda o programación
   dinámica.
+
+## Preguntas de entrevista sobre bits en Python
+
+- **¿Por qué `~5` es `-6`?** Python trata los negativos como si su signo se
+  extendiera indefinidamente; para todo entero `x`, `~x == -x - 1`.
+- **¿Cómo se comprueba una potencia de dos?** Verifica que `n > 0` y que
+  `(n & (n - 1)) == 0`.
+- **¿Cómo se conservan solo 32 bits?** Aplica la máscara
+  `valor & ((1 << 32) - 1)` para obtener esos bits como entero sin signo.
