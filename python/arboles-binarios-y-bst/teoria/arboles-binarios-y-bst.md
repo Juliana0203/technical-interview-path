@@ -44,3 +44,35 @@ balance, sirve para consultas de rango. Evita asumir `O(log n)` en el árbol
 simple: insertar valores ordenados puede producir una cadena. Para búsqueda por
 clave sin orden, un diccionario suele ser más simple; para un mínimo frecuente,
 un heap puede ser más apropiado.
+
+## Representación visual
+
+Cada comparación es como elegir una rama en un árbol genealógico: en un BST se
+va a la izquierda para valores menores y a la derecha para valores mayores.
+
+```text
+       5              Buscar 7:
+      / \             7 > 5 -> derecha
+     3   7            7 == 7 -> encontrado
+    / \               inorder: 1, 3, 4, 5, 7
+   1   4
+```
+
+Cada línea representa una referencia entre objetos; no exige nodos contiguos.
+
+## Trampas comunes y casos borde
+
+- **Revisar solo el padre:** la regla del BST se aplica a todo el subárbol;
+  al validar, propaga los límites inferior y superior.
+- **Asumir balance automático:** inserciones ordenadas pueden formar una cadena;
+  considera O(n) en el peor caso o usa un árbol balanceado.
+- **Perder ramas al eliminar:** distingue hoja, un hijo y dos hijos; reconecta
+  el subárbol y comprueba también la eliminación de la raíz.
+- **Ignorar vacío y duplicados:** verifica `raíz is None` y define la política
+  de duplicados; la implementación local no los inserta.
+
+## Aplicaciones en la vida real y sistemas
+
+- Mantener índices ordenados y consultas de rango mediante árboles balanceados.
+- Representar expresiones matemáticas o la estructura de un programa.
+- Organizar jerarquías, como categorías y subcategorías de un catálogo.

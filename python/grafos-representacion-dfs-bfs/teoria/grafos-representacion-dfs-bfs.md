@@ -53,3 +53,39 @@ Usa listas de adyacencia en redes dispersas y BFS para distancias sin pesos.
 DFS es útil para explorar componentes. Si la red es muy densa y se consultan
 aristas entre pares constantemente, una matriz puede ser conveniente. BFS no
 resuelve directamente caminos mínimos con pesos arbitrarios.
+
+## Representación visual
+
+Como al recorrer estaciones conectadas, BFS explora por cercanía y DFS sigue
+un camino antes de regresar. Con vecinos procesados en orden alfabético:
+
+```text
+      A
+     / \
+    B   C
+    |
+    D
+
+BFS desde A: A -> B -> C -> D   (por niveles)
+DFS desde A: A -> B -> D -> C   (profundiza primero)
+```
+
+Es un orden posible: en el módulo local los vecinos se guardan en conjuntos y
+su orden de recorrido no está garantizado.
+
+## Trampas comunes y casos borde
+
+- **Olvidar los visitados:** un ciclo puede repetir nodos indefinidamente;
+  marca cada vértice al descubrirlo.
+- **Suponer que todos son alcanzables:** un recorrido desde un origen no visita
+  componentes desconectados; inicia otro recorrido en cada vértice pendiente.
+- **Usar `list.pop(0)` en BFS:** desplaza elementos y cuesta O(n); utiliza
+  `collections.deque` y `popleft()`.
+- **Aplicar BFS común a pesos arbitrarios:** minimiza el número de aristas,
+  no necesariamente el peso; elige un algoritmo adecuado a los pesos.
+
+## Aplicaciones en la vida real y sistemas
+
+- Modelar rutas entre estaciones y buscar trayectos con menos conexiones.
+- Detectar dependencias entre paquetes o servicios.
+- Explorar relaciones entre usuarios o componentes de una red.

@@ -16,6 +16,9 @@ Debe estar redactada en español, con formato Markdown limpio, tablas y bloques 
 2. **Tabla de Métodos y Complejidad:** Tabla con cada operación, descripción breve y su complejidad temporal ($O(1)$, $O(\log N)$, $O(N)$, etc.) tanto promedio como en el peor caso.
 3. **Detalle de cada Método/Operación:** Explicación paso a paso de cómo funciona internamente cada función clave y sus casos borde (*edge cases*).
 4. **Cuándo usarla vs. Cuándo evitarla:** Comparativa práctica frente a otras estructuras/algoritmos.
+5. **Representación visual:** Diagrama ASCII o Mermaid que muestre la estructura en memoria o el algoritmo paso a paso.
+6. **Trampas comunes y casos borde:** De 3 a 5 errores frecuentes, cada uno con una indicación breve para evitarlos.
+7. **Aplicaciones en la vida real y sistemas:** De 2 a 3 usos concretos en ingeniería de software.
 
 #### B. Implementaciones en Python (`.py`)
 - Código modular, con *type hints* (`int`, `list[int]`, `bool`, etc.) y *docstrings* explicando la complejidad temporal y espacial de cada método.

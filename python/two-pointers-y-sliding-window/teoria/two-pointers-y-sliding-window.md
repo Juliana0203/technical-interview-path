@@ -113,3 +113,43 @@ El diccionario conserva hasta `d` caracteres distintos de toda la entrada, no so
 - [167. Two Sum II - Input Array Is Sorted](../ejercicios/two-sum-ii_leetcode.py): pareja en lista ordenada.
 - [3. Longest Substring Without Repeating Characters](../ejercicios/longest-substring-without-repeating-characters_leetcode.py): ventana variable con posiciones.
 - [209. Minimum Size Subarray Sum](../ejercicios/minimum-size-subarray-sum_leetcode.py): ventana variable con suma positiva.
+
+## Representación visual
+
+Dos personas se acercan desde los extremos; una ventana, en cambio, es un
+marco que se desliza sobre posiciones contiguas.
+
+```text
+Dos extremos para sumar 6:
+[1, 2, 4, 7]  -> 1 + 7 = 8: mover derecha
+ ^        ^
+[1, 2, 4, 7]  -> 1 + 4 = 5: mover izquierda
+ ^     ^
+[1, 2, 4, 7]  -> 2 + 4 = 6: encontrado
+    ^  ^
+
+Ventana fija de tamaño 2:
+[[2, -1], 3, 4] -> [2, [-1, 3], 4] -> [2, -1, [3, 4]]
+```
+
+Los corchetes interiores solo indican el intervalo activo; no implican copiar
+la lista mediante cortes.
+
+## Trampas comunes y casos borde
+
+Para evitar los errores enumerados arriba:
+
+- **Orden e índices:** verifica que la entrada de dos extremos esté ordenada y
+  adapta los índices de base cero o uno al contrato del problema.
+- **Ventana fija y negativos:** valida `1 <= k <= n`, resta el valor que sale
+  e inicializa el máximo con la primera ventana, no con cero.
+- **Ventana variable:** para contraer según una suma, verifica la positividad
+  requerida; con negativos utiliza otra estrategia adecuada.
+- **Repeticiones y eficiencia:** evita retroceder `left` con `max` y actualiza
+  el estado incrementalmente en lugar de copiar o recalcular cada ventana.
+
+## Aplicaciones en la vida real y sistemas
+
+- Calcular métricas sobre las últimas `k` muestras de un sensor.
+- Buscar segmentos contiguos de registros que cumplen una condición.
+- Comparar secuencias ordenadas o buscar parejas que satisfacen un objetivo.

@@ -121,3 +121,35 @@ Para un número pequeño de indicadores, un `set` o un `dict` puede ser más leg
 4. Contar bits en un entero negativo sin convertirlo primero a un ancho fijo.
 5. Confundir XOR (`^`) con exponenciación: en Python, `^` es XOR y `**` es potencia.
 6. Desplazar por una cantidad negativa, lo cual genera `ValueError`.
+
+## Representación visual
+
+Una máscara funciona como una plantilla que deja pasar solo las casillas
+marcadas. Para consultar el bit 1 de `0b1010`:
+
+```text
+Posición:       3 2 1 0
+Valor:          1 0 1 0    0b1010
+Máscara:        0 0 1 0    1 << 1
+AND:            0 0 1 0    resultado distinto de cero: bit activo
+```
+
+## Trampas comunes y casos borde
+
+Para evitar los errores enumerados arriba:
+
+- **Ancho y signo:** usa `valor & ((1 << ancho) - 1)` cuando se requiera una
+  representación de ancho fijo y valida que el ancho sea positivo.
+- **Índices y desplazamientos:** valida que sean no negativos antes de desplazar;
+  comprueba también la posición cero.
+- **Potencias y conteo:** exige `n > 0` para la prueba de potencia de dos y,
+  para contar bits de un negativo, fija primero un ancho.
+- **Operadores y precedencia:** `^` es XOR, no potencia (`**`); usa paréntesis
+  explícitos, por ejemplo `(valor & mascara) == mascara`.
+
+## Aplicaciones en la vida real y sistemas
+
+- Guardar y comprobar permisos representados como indicadores binarios.
+- Interpretar campos de protocolos y formatos binarios de ancho definido.
+- Representar subconjuntos pequeños en algoritmos de búsqueda o programación
+  dinámica.

@@ -45,3 +45,36 @@ Es útil para múltiples búsquedas sobre una secuencia ordenada con acceso por
 índice. Para una sola búsqueda en datos desordenados puede ser mejor un recorrido
 lineal que ordenar primero; para una lista enlazada, acceder al centro no es
 constante y se pierde la ventaja habitual.
+
+## Representación visual
+
+Buscar es como abrir un diccionario por la mitad y descartar las páginas que
+no pueden contener la palabra. Para buscar `7`:
+
+```text
+Índices:       0   1   2   3   4
+Valores:      [1,  3,  5,  7,  9]
+Intervalo:     ^       ^       ^
+             izq     medio    der     5 < 7: descartar índices 0..2
+Intervalo:                 ^   ^
+                         izq   der
+Medio:                   7             encontrado en índice 3
+```
+
+## Trampas comunes y casos borde
+
+- **Buscar en datos desordenados:** ordenar o comprobar la precondición antes
+  de buscar; ordenar modifica las posiciones si se hace sobre la misma lista.
+- **Excluir el último candidato:** con extremos inclusivos usa
+  `izquierda <= derecha` y prueba listas vacías y de un elemento.
+- **No reducir el intervalo:** después de descartar el medio usa `medio + 1`
+  o `medio - 1`, según el lado, para evitar ciclos infinitos.
+- **Suponer que encuentra el primer duplicado:** la búsqueda general puede
+  devolver cualquier coincidencia; usa una variante de límite inferior si
+  necesitas la primera.
+
+## Aplicaciones en la vida real y sistemas
+
+- Buscar un identificador en una colección ordenada en memoria.
+- Encontrar el punto de inserción de un evento en una lista por fecha.
+- Consultar umbrales en tablas ordenadas, como rangos de precios o tarifas.

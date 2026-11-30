@@ -5,7 +5,7 @@ Un **algoritmo** es un conjunto de instrucciones bien definidas para resolver un
 
 La **Notación Big O** es una métrica en lenguaje matemático que se utiliza en ciencias de la computación para describir cómo crece el tiempo de ejecución (complejidad temporal) o el consumo de memoria (complejidad espacial) de un algoritmo a medida que el tamaño de los datos de entrada ($n$) aumenta.
 
-En palabras simples, la notación Big O no porporciona una medición exacta del tiempo de ejecución, sino que dice el número de operaciones que hará un algoritmo. Este establece un tiempo de ejecución en el peor de los casos. 
+En palabras simples, la notación Big O no proporciona una medición exacta del tiempo de ejecución: expresa una cota superior del crecimiento de una función de costo. Puede aplicarse al mejor, al promedio o al peor caso, siempre que se indique cuál se analiza.
 
 En términos matemáticos, describe el límite de una función cuando los argumentos de entrada tienden al infinito o a un valor en particular.
 
@@ -83,7 +83,7 @@ def encontrar_maximo(lista):
 ```
 
 ### 4. $O(n^2)$ — Tiempo Cuadrático
-* **Qué significa:** El crecimiento de las funciones con tiempo cuadrático es exponencial, generalmente se observa en las funciones con bucles anidados. Se debe controlar correctamente la cantidad de elementos de entrada que tienen estos algoritmos, ya que el tiempo de ejecución puede descontrolarse rápidamente al tener un crecimiento tan elevado.
+* **Qué significa:** El crecimiento cuadrático es polinómico, no exponencial, y suele observarse cuando dos bucles recorren una cantidad proporcional a la entrada. Se debe controlar correctamente la cantidad de elementos de entrada que tienen estos algoritmos, ya que el tiempo de ejecución puede crecer rápidamente.
 * **Ejemplo en Python:** Involucra bucles anidados donde cada elemento se procesa en función de todos los demás.
 ```python
 def buscar_duplicados_fuerza_bruta(lista):
@@ -114,4 +114,38 @@ def fibonacci_recursivo_ingenuo(n):
     return n
   return fibonacci_recursivo_ingenuo(n - 1) + fibonacci_recursivo_ingenuo(n - 2)
 ```
+
+## Representación visual
+
+Piensa en el costo como el número de casillas que revisas al aumentar el
+tamaño de la entrada. Esta comparación cuenta operaciones simplificadas:
+
+```text
+Tamaño n       O(1)       O(n)       O(n²)       O(2ⁿ)
+   2             1           2            4            4
+   4             1           4           16           16
+   8             1           8           64          256
+```
+
+Son ejemplos de funciones de crecimiento, no tiempos medidos ni conteos exactos
+de todos los algoritmos que pertenecen a esas categorías.
+
+## Trampas comunes y casos borde
+
+- **Confundir cota con caso:** Big O describe una cota superior; especifica si
+  analizas el mejor, el promedio o el peor caso.
+- **Llamar exponencial a O(n²):** el cuadrado es polinómico; compara con
+  O(2ⁿ), donde la variable aparece en el exponente.
+- **Contar bucles sin sus límites:** dos bucles anidados no siempre cuestan
+  O(n²); suma las iteraciones reales, incluidos límites variables.
+- **Olvidar memoria auxiliar:** cuenta copias, estructuras adicionales y
+  llamadas recursivas por separado del tiempo y de la entrada.
+- **Ignorar el tamaño de las operaciones:** en Python, cortar una lista o
+  trabajar con enteros muy grandes puede costar más que O(1).
+
+## Aplicaciones en la vida real y sistemas
+
+- Comparar estrategias de búsqueda cuando crece el número de registros.
+- Estimar memoria para procesar archivos o colecciones de gran tamaño.
+- Detectar operaciones costosas al diseñar un servicio que debe escalar.
 

@@ -47,3 +47,33 @@ assert a | b == {1, 2, 3}
 Úsalo para detectar duplicados y consultas de pertenencia frecuentes. Si
 necesitas conservar duplicados usa una lista o un contador; si requieres pares
 clave-valor usa `dict`, y si necesitas orden explícito usa una lista ordenada.
+
+## Representación visual
+
+Como una caja que rechaza tarjetas repetidas, el conjunto conserva un solo
+ejemplar de cada valor. En el conjunto educativo, valores con el mismo índice
+comparten una cubeta:
+
+```text
+capacidad = 8; índice = hash(valor) % 8
+1  -> cubeta 1: [1]
+9  -> cubeta 1: [1, 9]   <- colisión, se comparan ambos valores
+1  -> cubeta 1: [1, 9]   <- duplicado, no se añade
+```
+
+## Trampas comunes y casos borde
+
+- **Esperar duplicados:** `set` conserva valores únicos; usa una lista o
+  `collections.Counter` si importan las repeticiones.
+- **Añadir objetos no hashables:** una lista no puede ser elemento de un
+  `set`; usa una tupla si sus componentes también son hashables.
+- **Depender del orden de iteración:** no lo uses como orden de presentación;
+  aplica `sorted` cuando necesites un orden explícito.
+- **Eliminar un valor ausente:** `remove` lanza `KeyError`; comprueba su
+  presencia o usa `discard` en el `set` integrado.
+
+## Aplicaciones en la vida real y sistemas
+
+- Deduplicar identificadores recibidos desde varias fuentes.
+- Registrar páginas o nodos ya visitados durante una búsqueda.
+- Comparar permisos requeridos y permisos disponibles mediante intersección.

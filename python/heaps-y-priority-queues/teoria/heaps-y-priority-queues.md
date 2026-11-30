@@ -46,3 +46,39 @@ Usa un heap para extraer repetidamente el menor elemento o gestionar prioridades
 Para buscar cualquier elemento, el heap no garantiza búsqueda rápida; un
 diccionario puede ser mejor. Para recorrer todo en orden, ordenar una lista
 puede ser más sencillo.
+
+## Representación visual
+
+Una cola de prioridad se parece a una sala de urgencias: sale primero quien
+tiene la prioridad más urgente, no necesariamente quien llegó primero.
+
+```text
+Min-heap:              1             Lista: [1, 3, 5, 7, 9]
+                      / \
+                     3   5
+                    / \
+                   7   9
+
+insertar 2 -> [1, 3, 2, 7, 9, 5]
+                     2 asciende al intercambiarse con 5
+```
+
+Cada padre es menor o igual que sus hijos; las posiciones entre ramas no
+necesitan estar ordenadas.
+
+## Trampas comunes y casos borde
+
+- **Tratar el heap como una lista ordenada:** solo la raíz es el mínimo;
+  extrae sucesivamente o usa `sorted` si necesitas todo en orden.
+- **Confundir min-heap con max-heap:** `heapq` usa el mínimo por defecto;
+  adapta las prioridades si necesitas extraer el máximo.
+- **Consultar o extraer del vacío:** comprueba que haya elementos o maneja
+  `IndexError`; prueba también un único elemento.
+- **Comparar objetos no comparables con igual prioridad:** usa una tupla
+  `(prioridad, contador, objeto)` con contador único para desempatar.
+
+## Aplicaciones en la vida real y sistemas
+
+- Planificar tareas según prioridad o fecha límite.
+- Seleccionar el siguiente nodo en algoritmos como Dijkstra.
+- Obtener los elementos más relevantes de un flujo de datos.

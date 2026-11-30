@@ -125,3 +125,42 @@ $O(N)$; las operaciones sobre la cabeza son $O(1)$. Usa una lista enlazada si
 insertas o eliminas frecuentemente desde la cabeza y necesitas enlazar nodos.
 Si necesitas acceso aleatorio, una lista de Python permite consultar un índice
 en $O(1)$ y suele ser más práctica.
+
+## Representación visual
+
+Una lista enlazada funciona como una búsqueda del tesoro: cada nodo guarda la
+referencia que permite encontrar el siguiente.
+
+```text
+head
+  |
+  v
+[10 | next] ---> [20 | next] ---> None
+
+push_front(5):
+head ---> [5 | next] ---> [10 | next] ---> [20 | next] ---> None
+```
+
+Los nodos pueden estar en posiciones distintas de memoria; las flechas
+representan referencias, no posiciones contiguas.
+
+## Trampas comunes y casos borde
+
+- **Perder el resto al cambiar enlaces:** guarda `current.next` antes de
+  modificarlo, especialmente al invertir la lista.
+- **Olvidar la cabeza:** al insertar o eliminar el primer nodo, actualiza
+  `head`; prueba listas vacías y de un solo nodo.
+- **Avanzar fuera de la lista:** verifica que el nodo no sea `None` antes de
+  acceder a `next` y valida los índices.
+- **Confundir la posición desde el final:** aquí `n = 0` es el último nodo;
+  rechaza `n < 0` y `n >= tamaño`.
+- **Crear un ciclo accidental:** revisa las referencias al reconectar nodos y
+  comprueba que el último apunte a `None`.
+
+## Aplicaciones en la vida real y sistemas
+
+- Implementar una cola o pila con nodos enlazados.
+- Mantener el orden de uso en una caché LRU junto con un diccionario, usando
+  una lista doblemente enlazada.
+- Representar secuencias de elementos que se insertan o eliminan mediante
+  referencias ya conocidas, como nodos en un editor.

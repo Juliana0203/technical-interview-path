@@ -67,3 +67,39 @@ Los elementos no están organizados de forma secuencial, sino jerárquica o en r
 | Búsquedas rápidas en datos ordenados o rangos | **Binary Search Tree (BST)** |
 | Obtener siempre el elemento más pequeño o más grande eficientemente | **Min/Max Heap** |
 | Modelar relaciones de red, conexiones o rutas | **Grafo** |
+
+## Representación visual
+
+Las estructuras son como distintas formas de organizar objetos: en una fila,
+en una jerarquía o en una red de conexiones.
+
+```text
+Array:          [A] [B] [C]        acceso por índice
+Lista enlazada: [A] -> [B] -> [C] -> None
+Árbol:                 A            jerarquía
+                      / \
+                     B   C
+Grafo:           A --- B            conexiones
+                  \   /
+                    C
+```
+
+En Python, las listas almacenan referencias a objetos; los nodos enlazados
+pueden estar en distintas posiciones de memoria.
+
+## Trampas comunes y casos borde
+
+- **Elegir solo por familiaridad:** identifica primero si necesitas acceso
+  por índice, búsqueda por clave, orden o prioridad.
+- **Suponer que todos los accesos son O(1):** en una lista enlazada hay que
+  recorrer nodos; consulta la complejidad de cada operación.
+- **Confundir el orden de pila y cola:** prueba varias inserciones y extracciones;
+  una pila es LIFO y una cola es FIFO.
+- **Ignorar estructuras vacías:** define si una operación devuelve un resultado
+  especial o lanza una excepción y prueba ese comportamiento.
+
+## Aplicaciones en la vida real y sistemas
+
+- Usar diccionarios para asociar identificadores de usuarios con sus datos.
+- Gestionar solicitudes pendientes mediante colas de trabajo.
+- Modelar dependencias entre servicios con grafos.

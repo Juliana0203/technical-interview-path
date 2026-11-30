@@ -45,3 +45,37 @@ trabajan con referencias a objetos, mientras las cubetas ocupan espacio adiciona
 proporcional a la capacidad de la tabla.
 
 ---
+
+## Representación visual
+
+La función hash actúa como un clasificador que asigna cada clave a una cubeta.
+Este ejemplo usa índices hipotéticos para mostrar una colisión:
+
+```text
+"Ana"  -> hash -> índice 1
+"Luis" -> hash -> índice 1   cubeta 1: [("Ana", 10), ("Luis", 20)]
+"Eva"  -> hash -> índice 2   cubeta 2: [("Eva", 30)]
+```
+
+La implementación local resuelve la colisión guardando ambas parejas en la
+misma cubeta y comparando sus claves. El esquema no representa el mecanismo
+interno exacto de `dict`.
+
+## Trampas comunes y casos borde
+
+- **Suponer que hash igual significa clave igual:** compara las claves dentro
+  de la cubeta; prueba dos claves distintas que colisionen.
+- **Confundir clave ausente con valor `None`:** comprueba la pertenencia por
+  separado cuando `None` sea un valor válido.
+- **Usar claves no hashables o con hash cambiante:** usa claves hashables y
+  estables mientras permanezcan en la tabla.
+- **Ignorar el redimensionamiento:** redistribuye todas las parejas al cambiar
+  la capacidad y distingue el costo amortizado del de una inserción concreta.
+- **No definir la ausencia:** la implementación local lanza `KeyError` en
+  `get` y `remove`; maneja esa excepción cuando corresponda.
+
+## Aplicaciones en la vida real y sistemas
+
+- Asociar identificadores de usuarios con sus perfiles en memoria.
+- Construir cachés para recuperar resultados por clave.
+- Contar frecuencias de palabras o eventos mediante un diccionario.

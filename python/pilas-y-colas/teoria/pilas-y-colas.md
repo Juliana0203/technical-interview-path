@@ -61,3 +61,31 @@ en `push` o `pop` una redimensión puntual de la lista puede tomar $O(N)$.
 Usa una pila para deshacer acciones o analizar expresiones, y una cola para
 procesar tareas en orden de llegada o hacer BFS. Ninguna es adecuada si necesitas
 acceso aleatorio frecuente; en ese caso usa una lista con índices.
+
+## Representación visual
+
+La pila se comporta como platos apilados; la cola, como una fila de personas.
+Si `A` entra antes que `B`:
+
+```text
+Pila (LIFO):  fondo [A, B] cima -> pop() sale B
+Cola (FIFO):  salida <- [A, B] <- entrada -> dequeue() sale A
+```
+
+## Trampas comunes y casos borde
+
+- **Invertir LIFO y FIFO:** prueba al menos dos elementos y verifica cuál sale
+  primero: el último en una pila y el primero en una cola.
+- **Extraer de una estructura vacía:** comprueba si está vacía o maneja
+  `IndexError` según el contrato.
+- **Usar `list.pop(0)` repetidamente para una cola:** desplaza los elementos;
+  usa `deque.popleft()` para extraer del frente.
+- **Confundir consulta con extracción:** `peek` o `front` no deben eliminar
+  elementos; verifica el tamaño antes y después.
+
+## Aplicaciones en la vida real y sistemas
+
+- Una pila guarda acciones para deshacer cambios en un editor.
+- Una cola organiza trabajos enviados a una impresora o a un procesador.
+- Una pila gestiona llamadas de funciones y una cola permite recorrer grafos
+  por niveles con BFS.

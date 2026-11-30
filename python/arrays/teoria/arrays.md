@@ -109,3 +109,39 @@ capacidad negativa genera `ValueError`.
 Usa arrays para acceso por índice y recorrido; para inserciones frecuentes al
 principio, una lista enlazada o `deque` puede evitar desplazar todos los valores.
 Al guardar objetos, una lista de Python almacena referencias a esos objetos.
+
+## Representación visual
+
+Un vector dinámico es como una fila de casillas reservadas: algunas contienen
+elementos y las restantes están disponibles para crecer.
+
+```text
+Índice:          0    1    2    3
+Referencias:    [A]  [B]  [ ]  [ ]
+                 tamaño = 2, capacidad = 4
+append(C)  ->   [A]  [B]  [C]  [ ]
+
+Si está lleno y se añade otro elemento:
+[A] [B] [C] [D]  ->  [A] [B] [C] [D] [E] [ ] [ ] [ ]
+       capacidad 4                 nueva capacidad 8
+```
+
+Al crecer se copia el bloque de referencias; los objetos referenciados no se
+copian necesariamente.
+
+## Trampas comunes y casos borde
+
+- **Confundir tamaño y capacidad:** solo son válidos los índices menores que
+  el tamaño, aunque haya casillas reservadas; valida `0 <= indice < tamaño`.
+- **Olvidar el extremo superior:** el último índice válido es `tamaño - 1`;
+  prueba también la entrada vacía y el índice igual al tamaño.
+- **Asumir que cada `append` cuesta siempre O(1):** una ampliación copia
+  referencias; distingue el costo amortizado del peor caso O(n).
+- **Modificar mientras recorres:** eliminar elementos desplaza los siguientes y
+  puede saltarse alguno; recorre una copia o compacta los elementos conservados.
+
+## Aplicaciones en la vida real y sistemas
+
+- Almacenar registros en memoria cuando se necesita acceso rápido por índice.
+- Mantener datos de una tabla o una interfaz que se consultan por posición.
+- Guardar muestras de métricas para procesarlas secuencialmente.
