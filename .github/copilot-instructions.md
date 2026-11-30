@@ -21,6 +21,8 @@ Debe estar redactada en español, con formato Markdown limpio, tablas y bloques 
 - Código modular, con *type hints* (`int`, `list[int]`, `bool`, etc.) y *docstrings* explicando la complejidad temporal y espacial de cada método.
 - Manejo explícito de errores y casos borde (ej. índices fuera de rango, estructuras vacías).
 - Bloque de pruebas unitarias rápidas al final para verificar el funcionamiento.
+- Cada tema nuevo en Python debe incluir pruebas automáticas con pytest en
+  `tests/`, cubriendo sus implementaciones, ejercicios y casos borde.
 
 #### C. Ejercicios de LeetCode (`_leetcode.py`)
 - Selecciona 3 o 4 ejercicios representativos (mezclando niveles *Easy* y *Medium*).

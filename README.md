@@ -35,10 +35,25 @@ Los materiales anteriores se han conservado: su contenido, formato y soluciones 
   git clone https://github.com/Juliana0203/technical-interview-path.git
   cd technical-interview-path
   python python\manipulacion-de-bits\manipulacion-de-bits.py
-  python -m unittest discover -s tests -v
   ```
 
   En macOS o Linux, reemplaza las barras invertidas de la ruta por `/`.
+
+### Pruebas automáticas
+
+Con Python 3.12 o posterior, crea y activa un entorno virtual, instala las
+dependencias y ejecuta las comprobaciones. En Windows PowerShell:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+ruff check .
+pytest -v
+```
+
+En macOS o Linux, activa el entorno con `source .venv/bin/activate`.
+La suite también ejecuta las pruebas `unittest` existentes mediante pytest.
 
 ## 🗺️ Mapa de estudio
 

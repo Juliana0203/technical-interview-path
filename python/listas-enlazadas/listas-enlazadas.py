@@ -139,7 +139,9 @@ class LinkedList:
     return removed_value
 
   def value_n_from_end(self, n: int):
-    """Retorna el valor del nodo a n posiciones desde el final O(N)."""
+    """Retorna el valor a n posiciones desde el final (0 es el último), O(N)."""
+    if n < 0:
+      raise IndexError("Índice inválido")
     slow = self.head
     fast = self.head
 
@@ -148,7 +150,10 @@ class LinkedList:
         raise IndexError("N es mayor que el tamaño de la lista")
       fast = fast.next
 
-    while fast and fast.next:
+    if fast is None:
+      raise IndexError("Índice fuera de rango")
+
+    while fast.next:
       slow = slow.next
       fast = fast.next
 

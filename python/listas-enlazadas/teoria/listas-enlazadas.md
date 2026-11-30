@@ -102,6 +102,8 @@ Una **Lista Enlazada** es una estructura de datos lineal compuesta por una caden
 
 ### 12. `value_n_from_end(n)` – Búsqueda desde el final
 - **Qué hace:** Encuentra y devuelve el valor del nodo situado a `n` posiciones contando desde el final hacia atrás.
+- **Índices:** `n = 0` identifica el último nodo; valores negativos o mayores
+  o iguales al tamaño producen `IndexError`.
 - **Funcionamiento interno:** Utiliza la técnica de **dos punteros** (un puntero rápido que se adelanta `n` pasos y un puntero lento que avanza junto con él hasta que el rápido llega al final).
 - **Costo:** $O(N)$.
 
