@@ -23,3 +23,16 @@ El repositorio está organizado por semanas y bloques de conocimiento para facil
 ├── semana-2/                 # (Próximamente: Estructuras lineales avanzadas - Stacks/Queues)
 ├── recursos/                 # Notas globales, chuletas (cheat sheets) de Git y comandos útiles
 └── README.md                 # Documentación principal del repositorio
+```
+
+## Progreso de temas de estudio
+
+### ✅ Manipulación de Bits (Bitwise Operations y Máscaras en Python)
+
+- [Guía teórica](python/manipulacion-de-bits/teoria/manipulacion-de-bits.md)
+- [Implementación en Python](python/manipulacion-de-bits/manipulacion-de-bits.py)
+- Ejercicios LeetCode:
+  - [136 — Single Number](python/manipulacion-de-bits/ejercicios/single-number_leetcode.py)
+  - [191 — Number of 1 Bits](python/manipulacion-de-bits/ejercicios/number-of-1-bits_leetcode.py)
+  - [338 — Counting Bits](python/manipulacion-de-bits/ejercicios/counting-bits_leetcode.py)
+  - [190 — Reverse Bits](python/manipulacion-de-bits/ejercicios/reverse-bits_leetcode.py)
