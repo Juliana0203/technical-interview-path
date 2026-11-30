@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "manipulacion-de-bits",
+    "title": "Manipulación de Bits (Bitwise Operations y Máscaras en Python)"
+  },
+  {
+    "slug": "two-pointers-y-sliding-window",
+    "title": "Two Pointers y Sliding Window en Python"
+  },
+  {
+    "slug": "prefix-sum-y-diferencias",
+    "title": "Prefix Sum (Sumas Acumuladas) y Arreglos de Diferencia en Python"
+  },
+  {
+    "slug": "busqueda-binaria-espacio-respuestas",
+    "title": "Búsqueda Binaria en el Espacio de Respuestas y bisect en Python"
+  },
+  {
+    "slug": "monotonic-stack-y-queue",
+    "title": "Monotonic Stack y Monotonic Queue en Python"
+  },
+  {
+    "slug": "arboles-binarios-y-bst",
+    "title": "Árboles Binarios y Binary Search Trees (BST) en Python"
+  },
+  {
+    "slug": "recorridos-arboles-dfs-bfs",
+    "title": "Recorridos en Árboles: Preorder, Inorder, Postorder y BFS en Python"
+  },
+  {
+    "slug": "arboles-balanceados-avl-bst",
+    "title": "Árboles Balanceados y Validación Estructural en Python"
+  },
+  {
+    "slug": "heaps-y-priority-queues",
+    "title": "Heaps y Priority Queues con heapq en Python"
+  },
+  {
+    "slug": "algoritmos-ordenamiento-clasicos",
+    "title": "Ordenamiento Clásico: Merge Sort, Quick Sort y Counting Sort en Python"
+  },
+  {
+    "slug": "ordenamiento-y-busqueda-top-k",
+    "title": "Quickselect y Problemas Top-K / K-th Element en Python"
+  },
+  {
+    "slug": "intervalos-y-sweep-line",
+    "title": "Manejo de Intervalos y Sweep Line en Python"
+  },
+  {
+    "slug": "grafos-representacion-dfs-bfs",
+    "title": "Grafos: Lista de Adyacencia, Matrices, BFS y DFS en Python"
+  },
+  {
+    "slug": "grafos-deteccion-ciclos-bipartito",
+    "title": "Grafos: Detección de Ciclos y Grafos Bipartitos en Python"
+  },
+  {
+    "slug": "orden-topologico-kahn-dfs",
+    "title": "Orden Topológico (Algoritmo de Kahn y DFS) en Python"
+  },
+  {
+    "slug": "union-find-disjoint-set",
+    "title": "Union-Find (Disjoint Set Union con Path Compression) en Python"
+  },
+  {
+    "slug": "caminos-cortos-dijkstra-bellman-ford",
+    "title": "Caminos Más Cortos: Dijkstra con heapq y Bellman-Ford en Python"
+  },
+  {
+    "slug": "arbol-expansion-minima-mst",
+    "title": "Árbol de Expansión Mínima (Kruskal y Prim) en Python"
+  },
+  {
+    "slug": "tries-arbol-prefijos",
+    "title": "Tries (Árboles de Prefijos) y Autocompletado en Python"
+  },
+  {
+    "slug": "strings-y-algoritmos-texto",
+    "title": "Manipulación de Cadenas, Anagramas y Hashing de Strings en Python"
+  },
+  {
+    "slug": "recursividad-y-memoizacion",
+    "title": "Recursividad Profunda, Call Stack y Memoización con functools.lru_cache en Python"
+  },
+  {
+    "slug": "backtracking-combinatoria",
+    "title": "Backtracking: Subsets, Permutations, Combinations y N-Queens en Python"
+  },
+  {
+    "slug": "programacion-dinamica-1d",
+    "title": "Programación Dinámica 1D: Fibonacci, House Robber y Coin Change en Python"
+  },
+  {
+    "slug": "programacion-dinamica-knapsack",
+    "title": "Programación Dinámica: 0/1 Knapsack y Unbounded Knapsack en Python"
+  },
+  {
+    "slug": "programacion-dinamica-2d-strings",
+    "title": "Programación Dinámica 2D: Grids, LCS y Edit Distance en Python"
+  },
+  {
+    "slug": "programacion-dinamica-en-arboles",
+    "title": "Programación Dinámica sobre Árboles en Python"
+  },
+  {
+    "slug": "algoritmos-voraces-greedy",
+    "title": "Algoritmos Voraces (Greedy) y Criterio de Selección en Python"
+  },
+  {
+    "slug": "matematica-y-teoria-de-numeros",
+    "title": "Matemática y Teoría de Números: MCD, Primos, Criba y Exponenciación Rápida en Python"
+  },
+  {
+    "slug": "fenwick-tree-binary-indexed-tree",
+    "title": "Fenwick Tree (Binary Indexed Tree) para Consultas de Rango en Python"
+  },
+  {
+    "slug": "segment-tree-consultas-rango",
+    "title": "Segment Tree (Árbol de Segmentos) para Rango y Actualizaciones en Python"
+  }
+]
