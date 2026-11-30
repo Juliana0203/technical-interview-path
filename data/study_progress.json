@@ -5,6 +5,12 @@
       "title": "Manipulación de Bits (Bitwise Operations y Máscaras en Python)",
       "language": "python",
       "date": "2026-11-30"
+    },
+    {
+      "slug": "two-pointers-y-sliding-window",
+      "title": "Two Pointers y Sliding Window en Python",
+      "language": "python",
+      "date": "2026-11-30"
     }
   ]
 }

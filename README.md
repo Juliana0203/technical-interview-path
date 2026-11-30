@@ -76,4 +76,8 @@ Los materiales anteriores se han conservado: su contenido, formato y soluciones 
 - [Teoría](python/manipulacion-de-bits/teoria/manipulacion-de-bits.md) e [implementación](python/manipulacion-de-bits/manipulacion-de-bits.py).
 - Ejercicios: [136 — Single Number](python/manipulacion-de-bits/ejercicios/single-number_leetcode.py), [191 — Number of 1 Bits](python/manipulacion-de-bits/ejercicios/number-of-1-bits_leetcode.py), [338 — Counting Bits](python/manipulacion-de-bits/ejercicios/counting-bits_leetcode.py), [190 — Reverse Bits](python/manipulacion-de-bits/ejercicios/reverse-bits_leetcode.py).
 
+### ✅ Two Pointers y Sliding Window — completado
+- [Teoría](python/two-pointers-y-sliding-window/teoria/two-pointers-y-sliding-window.md) e [implementación](python/two-pointers-y-sliding-window/two-pointers-y-sliding-window.py).
+- Ejercicios: [344 — Reverse String](python/two-pointers-y-sliding-window/ejercicios/reverse-string_leetcode.py), [167 — Two Sum II](python/two-pointers-y-sliding-window/ejercicios/two-sum-ii_leetcode.py), [3 — Longest Substring Without Repeating Characters](python/two-pointers-y-sliding-window/ejercicios/longest-substring-without-repeating-characters_leetcode.py), [209 — Minimum Size Subarray Sum](python/two-pointers-y-sliding-window/ejercicios/minimum-size-subarray-sum_leetcode.py).
+
 El [generador de temas](scripts/generate_daily_topic.py) crea bases iniciales bajo `python/<tema>/` y conserva los archivos existentes. Su registro de progreso indica temas **inicializados**, no garantiza que el contenido generado esté completo.
