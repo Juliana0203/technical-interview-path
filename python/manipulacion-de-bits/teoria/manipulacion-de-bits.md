@@ -48,12 +48,13 @@ Sea `B` la cantidad de dígitos internos necesarios para representar el entero (
 |---|---|---:|---:|---:|
 | AND, OR, XOR, NOT | Combinar o invertir bits | `O(B)` | `O(B)` | `O(B)` para el resultado |
 | Desplazamiento | Mover bits `k` posiciones | `O(B + k)` | `O(B + k)` | `O(B + k)` para el resultado |
-| Leer, establecer, limpiar o alternar un bit | Consultar o cambiar una posición | `O(B)` | `O(B)` | `O(B)` para el resultado |
+| Leer un bit | Consultar una posición | `O(B)` | `O(B)` | `O(B)` para temporales |
+| Establecer, limpiar o alternar un bit | Crear una máscara para la posición `i` | `O(B + I)` | `O(B + I)` | `O(B + I)` para máscara y resultado |
 | Comprobar potencia de dos | Verificar `n > 0` y `n & (n - 1) == 0` | `O(B)` | `O(B)` | `O(B)` para operaciones intermedias |
-| Contar bits activos (Kernighan) | Eliminar el bit activo menos significativo por iteración | `O(B)` | `O(B)` | `O(1)` contadores, aparte de los enteros temporales |
+| Contar bits activos (Kernighan) | Eliminar el bit activo menos significativo por iteración | `O(P·B)` | `O(B²)` | `O(B)` para enteros temporales |
 | Recorrer todos los submáscaras de `m` bits | Visitar cada combinación de bits | `O(2ᵐ)` | `O(2ᵐ)` | `O(1)` si se procesan en línea |
 
-En análisis algorítmico habitual, `B` se trata como constante si el dominio es un entero de ancho fijo. El espacio auxiliar de un entero resultado en Python también crece con su tamaño.
+Aquí `I` es el número de dígitos internos necesarios para la máscara `1 << i` y `P` es el número de bits activos. Cada iteración de Kernighan realiza operaciones de hasta `O(B)` sobre enteros arbitrariamente grandes; como `P` puede ser proporcional a `B`, el peor caso es `O(B²)`. Si se supone una palabra de ancho fijo, cada operación es constante y el conteo toma `O(P)` iteraciones. El espacio de los enteros temporales también crece con su tamaño.
 
 ## Operaciones clave paso a paso
 

@@ -93,6 +93,7 @@ Una **Lista Enlazada** es una estructura de datos lineal compuesta por una caden
 
 ### 11. `erase(index)` – Eliminación por índice
 - **Qué hace:** Remueve el nodo ubicado exactamente en el índice dado.
+- **Casos borde:** índices negativos o fuera de rango y listas vacías generan `IndexError` sin modificar la lista.
 - **Funcionamiento interno:** 
   1. Si el índice es `0`, equivale a `pop_front`.
   2. Se navega hasta el nodo en la posición `index - 1`.
@@ -113,3 +114,12 @@ Una **Lista Enlazada** es una estructura de datos lineal compuesta por una caden
 - **Qué hace:** Busca la primera aparición de un nodo que contenga el valor especificado y lo elimina de la lista.
 - **Funcionamiento interno:** Se recorre la lista comparando el valor de cada nodo. Si se encuentra, se ajustan los punteros del nodo anterior para saltarlo.
 - **Costo:** $O(N)$.
+
+## Comparación y memoria
+
+Cada nodo es un objeto con una referencia al siguiente; no se necesita un bloque
+contiguo de nodos. Las operaciones de acceso y recorrido tienen peor caso
+$O(N)$; las operaciones sobre la cabeza son $O(1)$. Usa una lista enlazada si
+insertas o eliminas frecuentemente desde la cabeza y necesitas enlazar nodos.
+Si necesitas acceso aleatorio, una lista de Python permite consultar un índice
+en $O(1)$ y suele ser más práctica.

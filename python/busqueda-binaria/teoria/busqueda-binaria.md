@@ -26,3 +26,22 @@ A diferencia de una búsqueda lineal (que revisa elemento por elemento en tiempo
 
 ## Requisito Indispensable
 Para que la búsqueda binaria funcione correctamente, **el arreglo de entrada DEBE estar ordenado**. Si no está ordenado, el resultado será incorrecto.
+
+Las funciones del repositorio no verifican el orden: hacerlo costaría $O(N)$.
+Para una entrada vacía o un objetivo ausente devuelven `-1`. Si hay duplicados
+pueden devolver cualquiera de las posiciones coincidentes.
+
+| Variante | Tiempo promedio | Peor caso | Espacio auxiliar |
+|---|---:|---:|---:|
+| Iterativa | O(log N) | O(log N) | O(1) |
+| Recursiva | O(log N) | O(log N) | O(log N) por llamadas |
+
+El mejor caso es $O(1)$ si el elemento central coincide. Los índices ocupan
+espacio constante y la lista original no se copia.
+
+## Cuándo usarla y cuándo evitarla
+
+Es útil para múltiples búsquedas sobre una secuencia ordenada con acceso por
+índice. Para una sola búsqueda en datos desordenados puede ser mejor un recorrido
+lineal que ordenar primero; para una lista enlazada, acceder al centro no es
+constante y se pierde la ventaja habitual.

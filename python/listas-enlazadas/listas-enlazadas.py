@@ -117,6 +117,8 @@ class LinkedList:
 
   def erase(self, index: int):
     """Elimina el nodo en el índice dado O(N)."""
+    if index < 0:
+      raise IndexError("Índice inválido")
     if self.empty():
       raise IndexError("La lista está vacía")
     if index == 0:

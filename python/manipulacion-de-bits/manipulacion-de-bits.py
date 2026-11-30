@@ -26,7 +26,7 @@ def get_bit(value: int, index: int) -> int:
 def set_bit(value: int, index: int) -> int:
     """Devuelve `value` con el bit `index` establecido.
 
-    Tiempo: O(B). Espacio: O(B) para el entero resultado.
+    Tiempo y espacio: O(B + I), con I el tamaño de la máscara.
     """
     _validate_bit_index(index)
     if type(value) is not int:
@@ -37,7 +37,7 @@ def set_bit(value: int, index: int) -> int:
 def clear_bit(value: int, index: int) -> int:
     """Devuelve `value` con el bit `index` limpiado.
 
-    Tiempo: O(B). Espacio: O(B) para el entero resultado.
+    Tiempo y espacio: O(B + I), con I el tamaño de la máscara.
     """
     _validate_bit_index(index)
     if type(value) is not int:
@@ -48,7 +48,7 @@ def clear_bit(value: int, index: int) -> int:
 def toggle_bit(value: int, index: int) -> int:
     """Devuelve `value` con el bit `index` alternado.
 
-    Tiempo: O(B). Espacio: O(B) para el entero resultado.
+    Tiempo y espacio: O(B + I), con I el tamaño de la máscara.
     """
     _validate_bit_index(index)
     if type(value) is not int:
@@ -69,8 +69,8 @@ def is_power_of_two(value: int) -> bool:
 def count_set_bits(value: int) -> int:
     """Cuenta los bits activos de un entero no negativo con Kernighan.
 
-    Tiempo: O(B), con una iteración por bit activo. Espacio: O(1) contadores,
-    aparte del tamaño de los enteros temporales.
+    Tiempo: O(P * B), peor caso O(B²), con P bits activos y B dígitos internos.
+    Espacio: O(B) para los enteros temporales.
     """
     if type(value) is not int:
         raise TypeError("El valor debe ser un entero.")

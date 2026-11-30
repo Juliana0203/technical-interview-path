@@ -12,8 +12,8 @@ Una **Pila** sigue el principio **LIFO** (*Last In, First Out* — El último en
 
 | Método | Descripción | Complejidad Temporal |
 | :--- | :--- | :--- |
-| `push(item)` | Agrega un elemento a la parte superior de la pila. | $O(1)$ |
-| `pop()` | Elimina y retorna el elemento de la parte superior. | $O(1)$ |
+| `push(item)` | Agrega un elemento a la parte superior de la pila. | $O(1)$ amortizado; $O(N)$ si la lista crece |
+| `pop()` | Elimina y retorna el elemento de la parte superior. | $O(1)$ amortizado; $O(N)$ si la lista reduce capacidad |
 | `peek()` / `top()` | Consulta el valor superior sin eliminarlo. | $O(1)$ |
 | `is_empty()` | Verifica si la pila no contiene elementos. | $O(1)$ |
 | `size()` | Retorna el número total de elementos en la pila. | $O(1)$ |
@@ -50,3 +50,14 @@ Una **Cola** sigue el principio **FIFO** (*First In, First Out* — El primero e
 
 * **Pila (Stack):** Se puede usar directamente una lista normal de Python utilizando `append()` para hacer `push` y `pop()` para extraer el último elemento.
 * **Cola (Queue):** Se debe importar `deque` desde el módulo `collections`, usando `append()` para entrar y `popleft()` para salir eficientemente.
+
+La lista guarda referencias a los elementos; `deque` organiza sus referencias en
+bloques. `pop`, `peek`, `dequeue` y `front` lanzan `IndexError` si la estructura
+está vacía. Para las demás operaciones de las tablas, el peor caso es $O(1)$;
+en `push` o `pop` una redimensión puntual de la lista puede tomar $O(N)$.
+
+## Cuándo usar y cuándo evitar
+
+Usa una pila para deshacer acciones o analizar expresiones, y una cola para
+procesar tareas en orden de llegada o hacer BFS. Ninguna es adecuada si necesitas
+acceso aleatorio frecuente; en ese caso usa una lista con índices.

@@ -4,6 +4,8 @@
 class DynamicArray:
 
   def __init__(self, initial_capacity: int = 4):
+    if initial_capacity < 0:
+      raise ValueError("La capacidad inicial no puede ser negativa")
     self.capacity = initial_capacity
     self.size = 0
     # Creamos un array estático simulado con valores None de tamaño fijo inicial
@@ -39,7 +41,7 @@ class DynamicArray:
 
   def _resize(self):
     """Método privado para duplicar la capacidad del array subyacente."""
-    self.capacity *= 2
+    self.capacity = max(1, self.capacity * 2)
     new_data = [None] * self.capacity
 
     # Copiar los elementos antiguos al nuevo array

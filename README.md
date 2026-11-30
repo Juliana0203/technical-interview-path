@@ -42,35 +42,39 @@ Los materiales anteriores se han conservado: su contenido, formato y soluciones 
 
 ### Arrays — material existente
 - [Teoría](python/arrays/teoria/arrays.md), [array dinámico](python/arrays/arrays.py) y [ejemplo con listas](python/arrays/ejemplos/listas.py).
-- Pendiente: ejercicios de LeetCode.
+- Ejercicios: [27](python/arrays/ejercicios/remove-element_leetcode.py), [26](python/arrays/ejercicios/remove-duplicates-from-sorted-array_leetcode.py), [238](python/arrays/ejercicios/product-of-array-except-self_leetcode.py).
 
 ### Tablas hash — material existente
 - [Teoría](python/tablas-hash/teoria/tablas-hash.md) e [implementación existente](python/tablas-hash/tablas-hash.py).
-- Pendiente: revisar y completar la implementación y agregar ejercicios.
+- Ejercicios: [383](python/tablas-hash/ejercicios/ransom-note_leetcode.py), [205](python/tablas-hash/ejercicios/isomorphic-strings_leetcode.py), [49](python/tablas-hash/ejercicios/group-anagrams_leetcode.py).
 
 ### Pilas y colas — material existente
 - [Teoría](python/pilas-y-colas/teoria/pilas-y-colas.md) e [implementación](python/pilas-y-colas/pilas-y-colas.py).
-- Pendiente: ejercicios de LeetCode.
+- Ejercicios: [20](python/pilas-y-colas/ejercicios/valid-parentheses_leetcode.py), [155](python/pilas-y-colas/ejercicios/min-stack_leetcode.py), [150](python/pilas-y-colas/ejercicios/evaluate-reverse-polish-notation_leetcode.py).
 
-### Conjuntos — ejemplo inicial
-- [Ejemplo](python/conjuntos/ejemplos/conjuntos.py). Pendientes: teoría, implementación y ejercicios.
+### Conjuntos — completado
+- [Teoría](python/conjuntos/teoria/conjuntos.md), [implementación](python/conjuntos/conjuntos.py) y [ejemplo](python/conjuntos/ejemplos/conjuntos.py).
+- Ejercicios: [349](python/conjuntos/ejercicios/intersection-of-two-arrays_leetcode.py), [202](python/conjuntos/ejercicios/happy-number_leetcode.py), [128](python/conjuntos/ejercicios/longest-consecutive-sequence_leetcode.py).
 
 ### Búsqueda binaria — material existente
 - [Teoría](python/busqueda-binaria/teoria/busqueda-binaria.md) e [implementaciones iterativa y recursiva](python/busqueda-binaria/busqueda-binaria.py).
-- Pendiente: ejercicios de LeetCode.
+- Ejercicios: [704](python/busqueda-binaria/ejercicios/binary-search_leetcode.py), [35](python/busqueda-binaria/ejercicios/search-insert-position_leetcode.py), [33](python/busqueda-binaria/ejercicios/search-in-rotated-sorted-array_leetcode.py).
 
 ### Listas enlazadas — material existente
 - [Teoría](python/listas-enlazadas/teoria/listas-enlazadas.md), [implementación](python/listas-enlazadas/listas-enlazadas.py) y [ejemplo](python/listas-enlazadas/ejemplos/listas-enlazadas.py).
 - Ejercicios: [Linked List Cycle](python/listas-enlazadas/ejercicios/linked-list-cycle_leetcode.py), [Merge Two Sorted Lists](python/listas-enlazadas/ejercicios/merge-two-sorted-lists_leetcode.py), [Remove Nth Node From End of List](python/listas-enlazadas/ejercicios/remove-nth-node-from-end-of-list_leetcode.py), [Reverse Linked List](python/listas-enlazadas/ejercicios/reverse-linked-list_leetcode.py).
 
-### Árboles binarios y BST — ejemplo inicial
-- [Ejemplo de árbol binario](python/arboles-binarios-y-bst/ejemplos/arboles-binarios.py). Pendientes: teoría, implementación y ejercicios.
+### Árboles binarios y BST — completado
+- [Teoría](python/arboles-binarios-y-bst/teoria/arboles-binarios-y-bst.md), [implementación](python/arboles-binarios-y-bst/arboles-binarios-y-bst.py) y [ejemplo](python/arboles-binarios-y-bst/ejemplos/arboles-binarios.py).
+- Ejercicios: [104](python/arboles-binarios-y-bst/ejercicios/maximum-depth-of-binary-tree_leetcode.py), [700](python/arboles-binarios-y-bst/ejercicios/search-in-a-binary-search-tree_leetcode.py), [98](python/arboles-binarios-y-bst/ejercicios/validate-binary-search-tree_leetcode.py).
 
-### Heaps y colas de prioridad — ejemplo inicial
-- [Ejemplo con `heapq`](python/heaps-y-priority-queues/ejemplos/heaps.py). Pendientes: teoría, implementación y ejercicios.
+### Heaps y colas de prioridad — completado
+- [Teoría](python/heaps-y-priority-queues/teoria/heaps-y-priority-queues.md), [implementación](python/heaps-y-priority-queues/heaps-y-priority-queues.py) y [ejemplo](python/heaps-y-priority-queues/ejemplos/heaps.py).
+- Ejercicios: [1046](python/heaps-y-priority-queues/ejercicios/last-stone-weight_leetcode.py), [215](python/heaps-y-priority-queues/ejercicios/kth-largest-element-in-an-array_leetcode.py), [703](python/heaps-y-priority-queues/ejercicios/kth-largest-element-in-a-stream_leetcode.py).
 
-### Grafos — ejemplo inicial
-- [Ejemplo de representación](python/grafos-representacion-dfs-bfs/ejemplos/grafos.py). Pendientes: teoría, implementación y ejercicios.
+### Grafos — completado
+- [Teoría](python/grafos-representacion-dfs-bfs/teoria/grafos-representacion-dfs-bfs.md), [implementación](python/grafos-representacion-dfs-bfs/grafos-representacion-dfs-bfs.py) y [ejemplo](python/grafos-representacion-dfs-bfs/ejemplos/grafos.py).
+- Ejercicios: [733](python/grafos-representacion-dfs-bfs/ejercicios/flood-fill_leetcode.py), [200](python/grafos-representacion-dfs-bfs/ejercicios/number-of-islands_leetcode.py), [1971](python/grafos-representacion-dfs-bfs/ejercicios/find-if-path-exists-in-graph_leetcode.py).
 
 ### ✅ Manipulación de bits — completado
 - [Teoría](python/manipulacion-de-bits/teoria/manipulacion-de-bits.md) e [implementación](python/manipulacion-de-bits/manipulacion-de-bits.py).

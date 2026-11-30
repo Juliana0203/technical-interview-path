@@ -20,7 +20,7 @@ Una **Tabla Hash** (conocida como `dict` en Python, `HashMap` en Java o `Diction
 ### 1. ¿Cómo funciona internamente?
 A diferencia de un array normal (donde buscas por un índice numérico secuencial), una tabla hash utiliza una **Función Hash (Hash Function)**:
 1. Le pasas una **Clave** (por ejemplo, el string `"Ana"`).
-2. La función hash procesa matemáticamente esa clave y genera un número entero único (código hash).
+2. La función hash procesa la clave y genera un código hash; distintas claves pueden compartirlo.
 3. Este número se utiliza para calcular el índice exacto en un array subyacente de memoria donde se guardará el **Valor**.
 4. Como resultado, la computadora va directamente a esa posición sin tener que recorrer toda la estructura, logrando un tiempo constante $O(1)$.
 
@@ -28,5 +28,20 @@ A diferencia de un array normal (donde buscas por un índice numérico secuencia
 * **Colisión:** Como el espacio de posibles claves es infinito pero la memoria del array es finita, puede ocurrir que dos claves distintas generen el mismo índice hash.
 * **Solución (Encadenamiento / Chaining):** Las buenas implementaciones guardan una pequeña lista de elementos en esa misma posición si ocurre una colisión.
 * **Peor Caso ($O(N)$):** Si la función hash es deficiente o demasiadas claves colisionan en la misma posición, la tabla hash se degrada y se comporta como una lista enlazada, donde buscar un elemento requiere recorrerlos todos.
+
+La implementación local usa encadenamiento y duplica la capacidad cuando la
+ocupación supera el 75 %. Por ello, `put` tiene costo promedio **amortizado**
+$O(1)$ si los hashes se distribuyen bien; una inserción que redimensiona puede
+costar $O(N)$. `get` y `remove` lanzan `KeyError` si la clave no existe.
+Las claves deben ser hashables y mantener un hash estable. La tabla de arriba
+también describe `contains` como concepto, pero no está implementado en este módulo.
+
+## Cuándo usar y cuándo evitar
+
+Usa una tabla hash para recuperar valores por clave sin recorrer todos los
+elementos. Si necesitas mantener las claves ordenadas o hacer consultas de
+rango, un árbol de búsqueda balanceado puede ser más apropiado. Los métodos
+trabajan con referencias a objetos, mientras las cubetas ocupan espacio adicional
+proporcional a la capacidad de la tabla.
 
 ---

@@ -2,6 +2,12 @@
 
 Un vector dinámico es una estructura de datos lineal que gestiona un bloque de memoria contigua y se redimensiona automáticamente cuando supera su capacidad máxima. A continuación, se detallan cada una de las funciones y operaciones fundamentales que componen su arquitectura.
 
+La [implementación de este repositorio](../arrays.py) ofrece `len`, `is_empty`,
+`get`, `set`, `append` y `remove` por índice. Las demás operaciones de esta
+guía son conceptos generales y no forman parte de esa implementación.
+Una capacidad inicial de cero es válida y crece a uno al insertar; una
+capacidad negativa genera `ValueError`.
+
 ---
 
 ## Resumen de Métodos y Complejidad Temporal
@@ -75,7 +81,9 @@ Un vector dinámico es una estructura de datos lineal que gestiona un bloque de 
 
 ### 10. `remove(item)` – Eliminación por valor
 * **Qué hace:** Busca un valor específico dentro del vector y **elimina todas las ocurrencias** que lo contengan (o la primera, dependiendo de la implementación deseada).
-* **Funcionamiento interno:** Recorre el vector buscando coincidencias con el ítem y ejecuta un proceso similar a `delete` para cada índice encontrado. Su costo es $O(N)$ por la búsqueda y el reordenamiento.
+* **Funcionamiento interno:** Para eliminar todas las apariciones en $O(N)$,
+  puede compactar en una sola pasada los elementos que se conservan. Si se
+  desplazan elementos después de cada eliminación, el peor caso es $O(N^2)$.
 
 ### 11. `find(item)` – Búsqueda de valor
 * **Qué hace:** Recorre el vector secuencialmente en busca del valor proporcionado.
@@ -89,3 +97,15 @@ Un vector dinámico es una estructura de datos lineal que gestiona un bloque de 
   2. Copia uno a uno los elementos del array antiguo al nuevo array mediante un bucle.
   3. Reemplaza la referencia del array antiguo por el nuevo array.
 * **Costo:** $O(N)$ temporalmente, pero al duplicar la capacidad, su costo se "amortiza" a $O(1)$ por cada inserción individual a largo plazo.
+
+## Comparación y complejidad de la implementación
+
+| Operación local | Promedio | Peor caso | Espacio auxiliar |
+|---|---:|---:|---:|
+| `len`, `is_empty`, `get`, `set` | O(1) | O(1) | O(1) |
+| `append` | O(1) amortizado | O(n) al crecer | O(n) al crecer |
+| `remove(index)` | O(n) | O(n) | O(1) |
+
+Usa arrays para acceso por índice y recorrido; para inserciones frecuentes al
+principio, una lista enlazada o `deque` puede evitar desplazar todos los valores.
+Al guardar objetos, una lista de Python almacena referencias a esos objetos.
