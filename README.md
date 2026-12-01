@@ -29,6 +29,7 @@ Los materiales anteriores se han conservado: su contenido, formato y soluciones 
 
 - **Para estudiar:** empieza por la guía de teoría y revisa sus ejemplos, complejidades y casos borde; después consulta la implementación.
 - **Para entrevistas:** intenta resolver los ejercicios de `ejercicios/` por tu cuenta y compara tu solución con las implementaciones disponibles.
+- **Para buscar ejercicios:** consulta el [índice de LeetCode en Python](LEETCODE_INDEX.md) por número, nombre, tema o patrón.
 - **Para practicar localmente en Windows:**
 
   ```powershell
