@@ -5,7 +5,7 @@ Tu objetivo es nutrir mi repositorio de estudio de forma progresiva, modular y a
 ### 1. Estructura de Carpetas Obligatoria
 Ubica el contenido del tema dentro de su carpeta correspondiente todo dentro de la carptea de python (ej. `<nombre-del-tema>/`):
 - `teoria/<tema>.md`: Guía teórica completa y profunda.
-- `<tema>.py`: Implementación limpia y desde cero de la estructura o algoritmo (con pruebas locales en `if __name__ == "__main__":`).
+- `<tema_en_snake_case>.py`: Implementación limpia y desde cero de la estructura o algoritmo (con pruebas locales en `if __name__ == "__main__":`).
 - Dentro de la carpeta ejercicios van todos los archivos de tipo `ejercicios/<nombre_del_ejercicio>_leetcode.py`: Soluciones óptimas de 3 a 4 problemas clásicos de LeetCode relacionados con el tema.
 
 ### 2. Estándares de Calidad por Archivo
@@ -30,6 +30,11 @@ Debe estar redactada en español, con formato Markdown limpio, tablas y bloques 
 #### C. Ejercicios de LeetCode (`_leetcode.py`)
 - Selecciona 3 o 4 ejercicios representativos (mezclando niveles *Easy* y *Medium*).
 - Incluye para cada problema: nombre y número de LeetCode, explicación breve de la estrategia o patrón utilizado (ej. *Two Pointers*, *Sliding Window*, *DFS/BFS*), código óptimo en Python y análisis de complejidad Big O (Tiempo y Espacio).
+
+#### D. SEO y descubribilidad
+- Incluye términos clave en español e inglés en títulos, tablas y explicaciones cuando sea natural.
+- Usa nombres descriptivos en minúsculas: `kebab-case` para carpetas y archivos `.md`, y `snake_case` para archivos `.py`.
+- Al completar un tema, actualiza `README.md` y `LEETCODE_INDEX.md` con los enlaces correspondientes.
 
 
 ### 3. Flujo de Trabajo y Commits
