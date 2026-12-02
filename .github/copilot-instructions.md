@@ -47,3 +47,14 @@ Debe estar redactada en español, con formato Markdown limpio, tablas y bloques 
 
 ---
 **Instrucción inicial:** Confirma que entendiste estas reglas y pregúntame cuál es el **Tema del Día** (o inicia directamente con el siguiente tema pendiente del plan: **Árboles Binarios y BST**).
+
+### Flujo de Commits Atómicos por Etapa
+Al crear o refinar un tema en el repositorio, **nunca agrupes todo en un único commit gigante**. Divide siempre los cambios en commits atómicos y descriptivos siguiendo *Conventional Commits*:
+
+1. **Teoría:** `docs(<slug>): agregar guia teorica, complejidad y diagramas`
+2. **Implementación en Python:** `feat(<slug>): implementar estructura o algoritmo en python`
+3. **Ejercicios de LeetCode:** `feat(<slug>): agregar soluciones de leetcode con analisis big o`
+4. **Pruebas unitarias (`pytest`):** `test(<slug>): agregar pruebas unitarias y casos borde`
+5. **Documentación global / índices:** `docs(readme): actualizar estado del tema e indices del repositorio`
+
+Para **refinamientos** posteriores sobre temas existentes, separa igualmente los commits según el tipo de mejora (`docs(<slug>): ...`, `refactor(<slug>): ...`, `test(<slug>): ...`).
