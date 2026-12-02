@@ -65,6 +65,7 @@ Busca con `Ctrl+F` por cualquiera de estas palabras clave y abre la carpeta del 
 | Complejidad algorítmica, Big O, time and space complexity | [Complejidad](python/complejidad-algoritmica/) |
 | Estructuras de datos, data structures | [Guía general](python/estructuras-de-datos/) |
 | Arreglos, vectores dinámicos, arrays, dynamic arrays | [Arrays](python/arrays/) |
+| Sumas prefijas, prefix sum, difference array, sumas de rangos | [Prefix Sum y diferencias](python/prefix-sum-y-diferencias/) |
 | Listas enlazadas, linked lists | [Listas enlazadas](python/listas-enlazadas/) |
 | Pilas y colas, stacks, queues, LIFO, FIFO | [Pilas y colas](python/pilas-y-colas/) |
 | Tablas hash, hash maps, hash tables, dictionaries | [Tablas hash](python/tablas-hash/) |
@@ -132,7 +133,7 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 |---:|---|---|
 | 07 | [Manipulación de bits (Bit Manipulation)](python/manipulacion-de-bits/) | Completado |
 | 08 | [Dos punteros y ventana deslizante (Two Pointers and Sliding Window)](python/two-pointers-y-sliding-window/) | Completado |
-| 09 | Sumas prefijas y arreglos de diferencia (Prefix Sum and Difference Arrays) | Pendiente |
+| 09 | [Sumas prefijas y arreglos de diferencia (Prefix Sum and Difference Arrays)](python/prefix-sum-y-diferencias/) | Completado |
 | 10 | Búsqueda binaria en el espacio de respuestas (Binary Search on Answer) | Pendiente |
 | 11 | Pila y cola monótonas (Monotonic Stack and Monotonic Queue) | Pendiente |
 
@@ -177,6 +178,10 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 | 36 | Árbol de segmentos (Segment Tree) | Pendiente |
 
 ## Índice de estudio de Python
+
+### Sumas prefijas y arreglos de diferencia (Prefix Sum) — completado
+- [Teoría](python/prefix-sum-y-diferencias/teoria/prefix-sum-y-diferencias.md) e [implementación](python/prefix-sum-y-diferencias/prefix_sum_y_diferencias.py).
+- Ejercicios: [303 — Range Sum Query - Immutable](python/prefix-sum-y-diferencias/ejercicios/range_sum_query_immutable_leetcode.py), [560 — Subarray Sum Equals K](python/prefix-sum-y-diferencias/ejercicios/subarray_sum_equals_k_leetcode.py), [304 — Range Sum Query 2D - Immutable](python/prefix-sum-y-diferencias/ejercicios/range_sum_query_2d_immutable_leetcode.py), [1109 — Corporate Flight Bookings](python/prefix-sum-y-diferencias/ejercicios/corporate_flight_bookings_leetcode.py).
 
 ### Complejidad algorítmica y Big O — material existente
 - [Teoría](python/complejidad-algoritmica/teoria/complejidad-algoritmica.md) y [referencia gráfica](python/complejidad-algoritmica/recursos/big-o-cheatsheet.pdf)

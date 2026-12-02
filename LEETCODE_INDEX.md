@@ -26,6 +26,18 @@ consideran de tamaño acotado.
 | 27. Remove Element | Easy | Compactación en el lugar | O(n) / O(1) | [Python](python/arrays/ejercicios/remove-element_leetcode.py) |
 | 238. Product of Array Except Self | Medium | Productos de prefijo y sufijo | O(n) / O(1) auxiliar; O(n) de salida | [Python](python/arrays/ejercicios/product-of-array-except-self_leetcode.py) |
 
+## Sumas prefijas y arreglos de diferencia
+
+| # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
+|---|---|---|---|---|
+| 303. Range Sum Query - Immutable | Easy | Prefijo 1D y consultas inclusivas | Inicialización O(n), consulta O(1) / O(n) | [Python](python/prefix-sum-y-diferencias/ejercicios/range_sum_query_immutable_leetcode.py) |
+| 304. Range Sum Query 2D - Immutable | Medium | Prefijo 2D e inclusión-exclusión | Inicialización O(r · c), consulta O(1) / O(r · c) | [Python](python/prefix-sum-y-diferencias/ejercicios/range_sum_query_2d_immutable_leetcode.py) |
+| 560. Subarray Sum Equals K | Medium | Prefijos y frecuencias para admitir negativos | O(n) esperado / O(n) | [Python](python/prefix-sum-y-diferencias/ejercicios/subarray_sum_equals_k_leetcode.py) |
+| 1109. Corporate Flight Bookings | Medium | Arreglo de diferencia para actualizaciones de rango | O(n + b) / O(n) | [Python](python/prefix-sum-y-diferencias/ejercicios/corporate_flight_bookings_leetcode.py) |
+
+`r` y `c` son las filas y columnas de la matriz; `b` es la cantidad de
+reservas. Las consultas de los problemas 303 y 304 usan rangos inclusivos.
+
 ## Listas enlazadas
 
 | # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |

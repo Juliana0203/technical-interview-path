@@ -29,6 +29,12 @@
       "title": "Grafos: Lista de Adyacencia, Matrices, BFS y DFS en Python",
       "language": "python",
       "date": "2026-11-30"
+    },
+    {
+      "slug": "prefix-sum-y-diferencias",
+      "title": "Prefix Sum (Sumas Acumuladas) y Arreglos de Diferencia en Python",
+      "language": "python",
+      "date": "2026-12-02"
     }
   ]
 }
