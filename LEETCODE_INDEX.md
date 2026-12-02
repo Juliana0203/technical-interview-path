@@ -82,6 +82,19 @@ en los problemas 205 y 383, `d` es el número de caracteres distintos.
 | 35. Search Insert Position | Easy | Búsqueda binaria del límite inferior | O(log n) / O(1) | [Python](python/busqueda-binaria/ejercicios/search-insert-position_leetcode.py) |
 | 704. Binary Search | Easy | Búsqueda binaria iterativa | O(log n) / O(1) | [Python](python/busqueda-binaria/ejercicios/binary-search_leetcode.py) |
 
+## Búsqueda binaria en el espacio de respuestas y `bisect`
+
+| # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
+|---|---|---|---|---|
+| 69. Sqrt(x) | Easy | Búsqueda binaria del mayor entero cuyo cuadrado cabe | O(log(x + 1)) / O(1) | [Python](python/busqueda-binaria-espacio-respuestas/ejercicios/sqrt_x_leetcode.py) |
+| 875. Koko Eating Bananas | Medium | Búsqueda binaria de velocidad mínima factible | O(n log M) / O(1) | [Python](python/busqueda-binaria-espacio-respuestas/ejercicios/koko_eating_bananas_leetcode.py) |
+| 1011. Capacity To Ship Packages Within D Days | Medium | Búsqueda binaria de capacidad y simulación greedy | O(n log S) / O(1) | [Python](python/busqueda-binaria-espacio-respuestas/ejercicios/capacity_to_ship_packages_within_d_days_leetcode.py) |
+| 1482. Minimum Number of Days to Make m Bouquets | Medium | Búsqueda binaria del primer día factible | O(n log D) / O(1) | [Python](python/busqueda-binaria-espacio-respuestas/ejercicios/minimum_number_of_days_to_make_m_bouquets_leetcode.py) |
+
+`M` es la pila más grande, `S` la suma de los pesos y `D` el rango de días
+de floración. Las búsquedas de `bisect` en listas ordenadas son O(log n);
+insertar en una lista con `insort` puede requerir O(n) por el desplazamiento.
+
 ## Manipulación de bits
 
 | # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |

@@ -35,6 +35,12 @@
       "title": "Prefix Sum (Sumas Acumuladas) y Arreglos de Diferencia en Python",
       "language": "python",
       "date": "2026-12-02"
+    },
+    {
+      "slug": "busqueda-binaria-espacio-respuestas",
+      "title": "Búsqueda Binaria en el Espacio de Respuestas y bisect en Python",
+      "language": "python",
+      "date": "2026-12-02"
     }
   ]
 }

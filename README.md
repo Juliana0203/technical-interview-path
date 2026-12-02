@@ -66,6 +66,7 @@ Busca con `Ctrl+F` por cualquiera de estas palabras clave y abre la carpeta del 
 | Estructuras de datos, data structures | [Guía general](python/estructuras-de-datos/) |
 | Arreglos, vectores dinámicos, arrays, dynamic arrays | [Arrays](python/arrays/) |
 | Sumas prefijas, prefix sum, difference array, sumas de rangos | [Prefix Sum y diferencias](python/prefix-sum-y-diferencias/) |
+| Búsqueda binaria de respuestas, binary search on answer, bisect, límites de inserción | [Búsqueda binaria en respuestas y bisect](python/busqueda-binaria-espacio-respuestas/) |
 | Listas enlazadas, linked lists | [Listas enlazadas](python/listas-enlazadas/) |
 | Pilas y colas, stacks, queues, LIFO, FIFO | [Pilas y colas](python/pilas-y-colas/) |
 | Tablas hash, hash maps, hash tables, dictionaries | [Tablas hash](python/tablas-hash/) |
@@ -134,7 +135,7 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 | 07 | [Manipulación de bits (Bit Manipulation)](python/manipulacion-de-bits/) | Completado |
 | 08 | [Dos punteros y ventana deslizante (Two Pointers and Sliding Window)](python/two-pointers-y-sliding-window/) | Completado |
 | 09 | [Sumas prefijas y arreglos de diferencia (Prefix Sum and Difference Arrays)](python/prefix-sum-y-diferencias/) | Completado |
-| 10 | Búsqueda binaria en el espacio de respuestas (Binary Search on Answer) | Pendiente |
+| 10 | [Búsqueda binaria en el espacio de respuestas y `bisect` (Binary Search on Answer)](python/busqueda-binaria-espacio-respuestas/) | Completado |
 | 11 | Pila y cola monótonas (Monotonic Stack and Monotonic Queue) | Pendiente |
 
 ### Fase 3: Árboles, heaps y ordenamiento | Trees, Heaps and Sorting
@@ -182,6 +183,10 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 ### Sumas prefijas y arreglos de diferencia (Prefix Sum) — completado
 - [Teoría](python/prefix-sum-y-diferencias/teoria/prefix-sum-y-diferencias.md) e [implementación](python/prefix-sum-y-diferencias/prefix_sum_y_diferencias.py).
 - Ejercicios: [303 — Range Sum Query - Immutable](python/prefix-sum-y-diferencias/ejercicios/range_sum_query_immutable_leetcode.py), [560 — Subarray Sum Equals K](python/prefix-sum-y-diferencias/ejercicios/subarray_sum_equals_k_leetcode.py), [304 — Range Sum Query 2D - Immutable](python/prefix-sum-y-diferencias/ejercicios/range_sum_query_2d_immutable_leetcode.py), [1109 — Corporate Flight Bookings](python/prefix-sum-y-diferencias/ejercicios/corporate_flight_bookings_leetcode.py).
+
+### Búsqueda binaria en el espacio de respuestas y `bisect` — completado
+- [Teoría](python/busqueda-binaria-espacio-respuestas/teoria/busqueda-binaria-espacio-respuestas.md) e [implementación](python/busqueda-binaria-espacio-respuestas/busqueda_binaria_espacio_respuestas.py).
+- Ejercicios: [69 — Sqrt(x)](python/busqueda-binaria-espacio-respuestas/ejercicios/sqrt_x_leetcode.py), [875 — Koko Eating Bananas](python/busqueda-binaria-espacio-respuestas/ejercicios/koko_eating_bananas_leetcode.py), [1011 — Capacity To Ship Packages Within D Days](python/busqueda-binaria-espacio-respuestas/ejercicios/capacity_to_ship_packages_within_d_days_leetcode.py), [1482 — Minimum Number of Days to Make m Bouquets](python/busqueda-binaria-espacio-respuestas/ejercicios/minimum_number_of_days_to_make_m_bouquets_leetcode.py).
 
 ### Complejidad algorítmica y Big O — material existente
 - [Teoría](python/complejidad-algoritmica/teoria/complejidad-algoritmica.md) y [referencia gráfica](python/complejidad-algoritmica/recursos/big-o-cheatsheet.pdf)
