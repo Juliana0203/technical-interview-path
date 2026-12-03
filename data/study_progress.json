@@ -41,6 +41,12 @@
       "title": "Búsqueda Binaria en el Espacio de Respuestas y bisect en Python",
       "language": "python",
       "date": "2026-12-02"
+    },
+    {
+      "slug": "monotonic-stack-y-queue",
+      "title": "Monotonic Stack y Monotonic Queue en Python",
+      "language": "python",
+      "date": "2026-12-03"
     }
   ]
 }

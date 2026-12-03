@@ -104,6 +104,17 @@ insertar en una lista con `insort` puede requerir O(n) por el desplazamiento.
 | 191. Number of 1 Bits | Easy | Kernighan: retirar el bit activo inferior | O(p) / O(1), con `p` bits activos | [Python](python/manipulacion-de-bits/ejercicios/number-of-1-bits_leetcode.py) |
 | 338. Counting Bits | Easy | Programación dinámica y operación AND | O(n) / O(n), incluida la salida | [Python](python/manipulacion-de-bits/ejercicios/counting-bits_leetcode.py) |
 
+## Pila y cola monótonas
+
+| # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
+|---|---|---|---|---|
+| 402. Remove K Digits | Medium | Pila creciente y selección voraz | O(n) / O(n), incluida la salida | [Python](python/monotonic-stack-y-queue/ejercicios/remove_k_digits_leetcode.py) |
+| 496. Next Greater Element I | Easy | Pila decreciente y diccionario | O(n + m) esperado / O(n) | [Python](python/monotonic-stack-y-queue/ejercicios/next_greater_element_i_leetcode.py) |
+| 739. Daily Temperatures | Medium | Pila de índices pendientes | O(n) / O(n) | [Python](python/monotonic-stack-y-queue/ejercicios/daily_temperatures_leetcode.py) |
+| 1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit | Medium | Ventana con deques de mínimo y máximo | O(n) / O(n) | [Python](python/monotonic-stack-y-queue/ejercicios/longest_continuous_subarray_with_absolute_diff_less_than_or_equal_to_limit_leetcode.py) |
+
+En el problema 496, `n` y `m` son las longitudes de `nums2` y `nums1`.
+
 ## Dos punteros y ventana deslizante
 
 | # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
