@@ -47,6 +47,12 @@
       "title": "Monotonic Stack y Monotonic Queue en Python",
       "language": "python",
       "date": "2026-12-03"
+    },
+    {
+      "slug": "recorridos-arboles-dfs-bfs",
+      "title": "Recorridos en Árboles: Preorder, Inorder, Postorder y BFS en Python",
+      "language": "python",
+      "date": "2026-12-03"
     }
   ]
 }

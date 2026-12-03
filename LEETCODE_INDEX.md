@@ -135,6 +135,17 @@ En el problema 496, `n` y `m` son las longitudes de `nums2` y `nums1`.
 `h` es la altura del árbol: puede ser O(log n) si está balanceado u O(n) si
 está degenerado.
 
+## Recorridos de árboles: DFS y BFS
+
+| # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
+|---|---|---|---|---|
+| 102. Binary Tree Level Order Traversal | Medium | BFS con cola por niveles | O(n) / O(w) | [Python](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_level_order_traversal_leetcode.py) |
+| 144. Binary Tree Preorder Traversal | Easy | DFS iterativo con pila | O(n) / O(h) | [Python](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_preorder_traversal_leetcode.py) |
+| 145. Binary Tree Postorder Traversal | Easy | DFS iterativo con nodos marcados | O(n) / O(h) | [Python](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_postorder_traversal_leetcode.py) |
+| 199. Binary Tree Right Side View | Medium | BFS con último nodo de cada nivel | O(n) / O(w) | [Python](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_right_side_view_leetcode.py) |
+
+`h` es la altura del árbol y `w` su ancho máximo; el espacio excluye la salida.
+
 ## Heaps y colas de prioridad
 
 | # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |

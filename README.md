@@ -76,6 +76,7 @@ Busca con `Ctrl+F` por cualquiera de estas palabras clave y abre la carpeta del 
 | Manipulación de bits, bit manipulation, bitwise, bitmask | [Bits](python/manipulacion-de-bits/) |
 | Dos punteros, two pointers, ventana deslizante, sliding window | [Two Pointers y Sliding Window](python/two-pointers-y-sliding-window/) |
 | Árboles binarios, binary trees, binary search tree, BST | [Árboles y BST](python/arboles-binarios-y-bst/) |
+| Recorridos de árboles, tree traversals, preorder, inorder, postorder, DFS, BFS | [Recorridos de árboles](python/recorridos-arboles-dfs-bfs/) |
 | Montículos, heaps, colas de prioridad, priority queues | [Heaps](python/heaps-y-priority-queues/) |
 | Grafos, graphs, búsqueda en profundidad y anchura, DFS, BFS | [Grafos](python/grafos-representacion-dfs-bfs/) |
 
@@ -144,7 +145,7 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 | # | Tema | Estado |
 |---:|---|---|
 | 12 | [Árboles binarios y de búsqueda (Binary Trees and BST)](python/arboles-binarios-y-bst/) | Completado |
-| 13 | Recorridos en árboles (Tree Traversals): DFS y BFS | Pendiente |
+| 13 | [Recorridos en árboles (Tree Traversals): DFS y BFS](python/recorridos-arboles-dfs-bfs/) | Completado |
 | 14 | Árboles balanceados y validación (Balanced Trees and Validation) | Pendiente |
 | 15 | [Montículos y colas de prioridad (Heaps and Priority Queues)](python/heaps-y-priority-queues/) | Completado |
 | 16 | Algoritmos de ordenamiento clásicos (Sorting Algorithms) | Pendiente |
@@ -192,6 +193,10 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 ### Pila y cola monótonas (Monotonic Stack and Queue) — completado
 - [Teoría](python/monotonic-stack-y-queue/teoria/monotonic-stack-y-queue.md) e [implementación](python/monotonic-stack-y-queue/monotonic_stack_y_queue.py).
 - Ejercicios: [496 — Next Greater Element I](python/monotonic-stack-y-queue/ejercicios/next_greater_element_i_leetcode.py), [739 — Daily Temperatures](python/monotonic-stack-y-queue/ejercicios/daily_temperatures_leetcode.py), [402 — Remove K Digits](python/monotonic-stack-y-queue/ejercicios/remove_k_digits_leetcode.py), [1438 — Longest Continuous Subarray](python/monotonic-stack-y-queue/ejercicios/longest_continuous_subarray_with_absolute_diff_less_than_or_equal_to_limit_leetcode.py).
+
+### Recorridos de árboles: preorder, inorder, postorder y BFS — completado
+- [Teoría](python/recorridos-arboles-dfs-bfs/teoria/recorridos-arboles-dfs-bfs.md) e [implementación](python/recorridos-arboles-dfs-bfs/recorridos_arboles_dfs_bfs.py).
+- Ejercicios: [144 — Binary Tree Preorder Traversal](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_preorder_traversal_leetcode.py), [145 — Binary Tree Postorder Traversal](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_postorder_traversal_leetcode.py), [102 — Binary Tree Level Order Traversal](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_level_order_traversal_leetcode.py), [199 — Binary Tree Right Side View](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_right_side_view_leetcode.py).
 
 ### Complejidad algorítmica y Big O — material existente
 - [Teoría](python/complejidad-algoritmica/teoria/complejidad-algoritmica.md) y [referencia gráfica](python/complejidad-algoritmica/recursos/big-o-cheatsheet.pdf)
