@@ -146,6 +146,18 @@ está degenerado.
 
 `h` es la altura del árbol y `w` su ancho máximo; el espacio excluye la salida.
 
+## Árboles AVL, balance y validación de BST
+
+| # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
+|---|---|---|---|---|
+| 98. Validate Binary Search Tree | Medium | DFS con límites de ancestros | O(n) / O(h) | [Python](python/arboles-balanceados-avl-bst/ejercicios/validate_binary_search_tree_leetcode.py) |
+| 108. Convert Sorted Array to Binary Search Tree | Easy | División por punto medio | O(n) / O(log n), más O(n) de salida | [Python](python/arboles-balanceados-avl-bst/ejercicios/convert_sorted_array_to_binary_search_tree_leetcode.py) |
+| 110. Balanced Binary Tree | Easy | Postorder iterativo con alturas | O(n) / O(h) | [Python](python/arboles-balanceados-avl-bst/ejercicios/balanced_binary_tree_leetcode.py) |
+| 230. Kth Smallest Element in a BST | Medium | Inorder iterativo hasta el rango k | O(h + k) / O(h) | [Python](python/arboles-balanceados-avl-bst/ejercicios/kth_smallest_element_in_a_bst_leetcode.py) |
+
+`h` es la altura; el ejercicio 98 presenta una variante distinta de la
+solución de la sección de BST. El espacio excluye la salida salvo indicación.
+
 ## Heaps y colas de prioridad
 
 | # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |

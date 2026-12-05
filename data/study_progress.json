@@ -53,6 +53,12 @@
       "title": "Recorridos en Árboles: Preorder, Inorder, Postorder y BFS en Python",
       "language": "python",
       "date": "2026-12-03"
+    },
+    {
+      "slug": "arboles-balanceados-avl-bst",
+      "title": "Árboles Balanceados y Validación Estructural en Python",
+      "language": "python",
+      "date": "2026-12-05"
     }
   ]
 }

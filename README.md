@@ -76,6 +76,7 @@ Busca con `Ctrl+F` por cualquiera de estas palabras clave y abre la carpeta del 
 | Manipulación de bits, bit manipulation, bitwise, bitmask | [Bits](python/manipulacion-de-bits/) |
 | Dos punteros, two pointers, ventana deslizante, sliding window | [Two Pointers y Sliding Window](python/two-pointers-y-sliding-window/) |
 | Árboles binarios, binary trees, binary search tree, BST | [Árboles y BST](python/arboles-binarios-y-bst/) |
+| Árboles balanceados, AVL, balanced trees, validación de BST | [Árboles AVL y validación](python/arboles-balanceados-avl-bst/) |
 | Recorridos de árboles, tree traversals, preorder, inorder, postorder, DFS, BFS | [Recorridos de árboles](python/recorridos-arboles-dfs-bfs/) |
 | Montículos, heaps, colas de prioridad, priority queues | [Heaps](python/heaps-y-priority-queues/) |
 | Grafos, graphs, búsqueda en profundidad y anchura, DFS, BFS | [Grafos](python/grafos-representacion-dfs-bfs/) |
@@ -146,7 +147,7 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 |---:|---|---|
 | 12 | [Árboles binarios y de búsqueda (Binary Trees and BST)](python/arboles-binarios-y-bst/) | Completado |
 | 13 | [Recorridos en árboles (Tree Traversals): DFS y BFS](python/recorridos-arboles-dfs-bfs/) | Completado |
-| 14 | Árboles balanceados y validación (Balanced Trees and Validation) | Pendiente |
+| 14 | [Árboles balanceados y validación (Balanced Trees and Validation)](python/arboles-balanceados-avl-bst/) | Completado |
 | 15 | [Montículos y colas de prioridad (Heaps and Priority Queues)](python/heaps-y-priority-queues/) | Completado |
 | 16 | Algoritmos de ordenamiento clásicos (Sorting Algorithms) | Pendiente |
 | 17 | Quickselect y problemas Top-K | Pendiente |
@@ -197,6 +198,10 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 ### Recorridos de árboles: preorder, inorder, postorder y BFS — completado
 - [Teoría](python/recorridos-arboles-dfs-bfs/teoria/recorridos-arboles-dfs-bfs.md) e [implementación](python/recorridos-arboles-dfs-bfs/recorridos_arboles_dfs_bfs.py).
 - Ejercicios: [144 — Binary Tree Preorder Traversal](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_preorder_traversal_leetcode.py), [145 — Binary Tree Postorder Traversal](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_postorder_traversal_leetcode.py), [102 — Binary Tree Level Order Traversal](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_level_order_traversal_leetcode.py), [199 — Binary Tree Right Side View](python/recorridos-arboles-dfs-bfs/ejercicios/binary_tree_right_side_view_leetcode.py).
+
+### Árboles balanceados AVL y validación de BST — completado
+- [Teoría](python/arboles-balanceados-avl-bst/teoria/arboles-balanceados-avl-bst.md) e [implementación](python/arboles-balanceados-avl-bst/arboles_balanceados_avl_bst.py).
+- Ejercicios: [110 — Balanced Binary Tree](python/arboles-balanceados-avl-bst/ejercicios/balanced_binary_tree_leetcode.py), [98 — Validate Binary Search Tree](python/arboles-balanceados-avl-bst/ejercicios/validate_binary_search_tree_leetcode.py), [108 — Convert Sorted Array to Binary Search Tree](python/arboles-balanceados-avl-bst/ejercicios/convert_sorted_array_to_binary_search_tree_leetcode.py), [230 — Kth Smallest Element in a BST](python/arboles-balanceados-avl-bst/ejercicios/kth_smallest_element_in_a_bst_leetcode.py).
 
 ### Complejidad algorítmica y Big O — material existente
 - [Teoría](python/complejidad-algoritmica/teoria/complejidad-algoritmica.md) y [referencia gráfica](python/complejidad-algoritmica/recursos/big-o-cheatsheet.pdf)
