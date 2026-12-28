@@ -59,6 +59,12 @@
       "title": "Árboles Balanceados y Validación Estructural en Python",
       "language": "python",
       "date": "2026-12-05"
+    },
+    {
+      "slug": "algoritmos-ordenamiento-clasicos",
+      "title": "Ordenamiento Clásico: Merge Sort, Quick Sort y Counting Sort en Python",
+      "language": "python",
+      "date": "2026-12-28"
     }
   ]
 }

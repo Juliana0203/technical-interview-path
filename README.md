@@ -79,6 +79,7 @@ Busca con `Ctrl+F` por cualquiera de estas palabras clave y abre la carpeta del 
 | Árboles balanceados, AVL, balanced trees, validación de BST | [Árboles AVL y validación](python/arboles-balanceados-avl-bst/) |
 | Recorridos de árboles, tree traversals, preorder, inorder, postorder, DFS, BFS | [Recorridos de árboles](python/recorridos-arboles-dfs-bfs/) |
 | Montículos, heaps, colas de prioridad, priority queues | [Heaps](python/heaps-y-priority-queues/) |
+| Ordenamiento, sorting, merge sort, quick sort, counting sort | [Ordenamiento clásico](python/algoritmos-ordenamiento-clasicos/) |
 | Grafos, graphs, búsqueda en profundidad y anchura, DFS, BFS | [Grafos](python/grafos-representacion-dfs-bfs/) |
 
 La **programación dinámica (dynamic programming)** y otros patrones figuran
@@ -149,7 +150,7 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 | 13 | [Recorridos en árboles (Tree Traversals): DFS y BFS](python/recorridos-arboles-dfs-bfs/) | Completado |
 | 14 | [Árboles balanceados y validación (Balanced Trees and Validation)](python/arboles-balanceados-avl-bst/) | Completado |
 | 15 | [Montículos y colas de prioridad (Heaps and Priority Queues)](python/heaps-y-priority-queues/) | Completado |
-| 16 | Algoritmos de ordenamiento clásicos (Sorting Algorithms) | Pendiente |
+| 16 | [Algoritmos de ordenamiento clásicos (Sorting Algorithms)](python/algoritmos-ordenamiento-clasicos/) | Completado |
 | 17 | Quickselect y problemas Top-K | Pendiente |
 | 18 | Intervalos y barrido de línea (Intervals and Sweep Line) | Pendiente |
 
@@ -202,6 +203,10 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 ### Árboles balanceados AVL y validación de BST — completado
 - [Teoría](python/arboles-balanceados-avl-bst/teoria/arboles-balanceados-avl-bst.md) e [implementación](python/arboles-balanceados-avl-bst/arboles_balanceados_avl_bst.py).
 - Ejercicios: [110 — Balanced Binary Tree](python/arboles-balanceados-avl-bst/ejercicios/balanced_binary_tree_leetcode.py), [98 — Validate Binary Search Tree](python/arboles-balanceados-avl-bst/ejercicios/validate_binary_search_tree_leetcode.py), [108 — Convert Sorted Array to Binary Search Tree](python/arboles-balanceados-avl-bst/ejercicios/convert_sorted_array_to_binary_search_tree_leetcode.py), [230 — Kth Smallest Element in a BST](python/arboles-balanceados-avl-bst/ejercicios/kth_smallest_element_in_a_bst_leetcode.py).
+
+### Ordenamiento clásico: Merge Sort, Quick Sort y Counting Sort — completado
+- [Teoría](python/algoritmos-ordenamiento-clasicos/teoria/algoritmos-ordenamiento-clasicos.md) e [implementación](python/algoritmos-ordenamiento-clasicos/algoritmos_ordenamiento_clasicos.py).
+- Ejercicios: [912 — Sort an Array](python/algoritmos-ordenamiento-clasicos/ejercicios/sort_an_array_leetcode.py), [75 — Sort Colors](python/algoritmos-ordenamiento-clasicos/ejercicios/sort_colors_leetcode.py), [88 — Merge Sorted Array](python/algoritmos-ordenamiento-clasicos/ejercicios/merge_sorted_array_leetcode.py), [1122 — Relative Sort Array](python/algoritmos-ordenamiento-clasicos/ejercicios/relative_sort_array_leetcode.py).
 
 ### Complejidad algorítmica y Big O — material existente
 - [Teoría](python/complejidad-algoritmica/teoria/complejidad-algoritmica.md) y [referencia gráfica](python/complejidad-algoritmica/recursos/big-o-cheatsheet.pdf)

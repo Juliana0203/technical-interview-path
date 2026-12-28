@@ -158,6 +158,18 @@ está degenerado.
 `h` es la altura; el ejercicio 98 presenta una variante distinta de la
 solución de la sección de BST. El espacio excluye la salida salvo indicación.
 
+## Ordenamiento clásico
+
+| # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
+|---|---|---|---|---|
+| 75. Sort Colors | Medium | Partición en tres vías | O(n) / O(1) | [Python](python/algoritmos-ordenamiento-clasicos/ejercicios/sort_colors_leetcode.py) |
+| 88. Merge Sorted Array | Easy | Mezcla desde el final | O(m + n) / O(1) | [Python](python/algoritmos-ordenamiento-clasicos/ejercicios/merge_sorted_array_leetcode.py) |
+| 912. Sort an Array | Medium | Merge Sort iterativo | O(n log n) / O(n) | [Python](python/algoritmos-ordenamiento-clasicos/ejercicios/sort_an_array_leetcode.py) |
+| 1122. Relative Sort Array | Easy | Conteo de frecuencias | O(n + m + K) / O(K) | [Python](python/algoritmos-ordenamiento-clasicos/ejercicios/relative_sort_array_leetcode.py) |
+
+En 1122, `n` y `m` son las longitudes de `arr1` y `arr2`, y `K = 1001`;
+el espacio excluye la lista de salida.
+
 ## Heaps y colas de prioridad
 
 | # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
