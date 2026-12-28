@@ -80,6 +80,7 @@ Busca con `Ctrl+F` por cualquiera de estas palabras clave y abre la carpeta del 
 | Recorridos de árboles, tree traversals, preorder, inorder, postorder, DFS, BFS | [Recorridos de árboles](python/recorridos-arboles-dfs-bfs/) |
 | Montículos, heaps, colas de prioridad, priority queues | [Heaps](python/heaps-y-priority-queues/) |
 | Ordenamiento, sorting, merge sort, quick sort, counting sort | [Ordenamiento clásico](python/algoritmos-ordenamiento-clasicos/) |
+| Selección, quickselect, top-k, k-ésimo mayor, kth largest, heap | [Quickselect y Top-K](python/ordenamiento-y-busqueda-top-k/) |
 | Grafos, graphs, búsqueda en profundidad y anchura, DFS, BFS | [Grafos](python/grafos-representacion-dfs-bfs/) |
 
 La **programación dinámica (dynamic programming)** y otros patrones figuran
@@ -151,7 +152,7 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 | 14 | [Árboles balanceados y validación (Balanced Trees and Validation)](python/arboles-balanceados-avl-bst/) | Completado |
 | 15 | [Montículos y colas de prioridad (Heaps and Priority Queues)](python/heaps-y-priority-queues/) | Completado |
 | 16 | [Algoritmos de ordenamiento clásicos (Sorting Algorithms)](python/algoritmos-ordenamiento-clasicos/) | Completado |
-| 17 | Quickselect y problemas Top-K | Pendiente |
+| 17 | [Quickselect y problemas Top-K](python/ordenamiento-y-busqueda-top-k/) | Completado |
 | 18 | Intervalos y barrido de línea (Intervals and Sweep Line) | Pendiente |
 
 ### Fase 4: Grafos, tries y recursividad | Graphs, Tries and Recursion
@@ -207,6 +208,10 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 ### Ordenamiento clásico: Merge Sort, Quick Sort y Counting Sort — completado
 - [Teoría](python/algoritmos-ordenamiento-clasicos/teoria/algoritmos-ordenamiento-clasicos.md) e [implementación](python/algoritmos-ordenamiento-clasicos/algoritmos_ordenamiento_clasicos.py).
 - Ejercicios: [912 — Sort an Array](python/algoritmos-ordenamiento-clasicos/ejercicios/sort_an_array_leetcode.py), [75 — Sort Colors](python/algoritmos-ordenamiento-clasicos/ejercicios/sort_colors_leetcode.py), [88 — Merge Sorted Array](python/algoritmos-ordenamiento-clasicos/ejercicios/merge_sorted_array_leetcode.py), [1122 — Relative Sort Array](python/algoritmos-ordenamiento-clasicos/ejercicios/relative_sort_array_leetcode.py).
+
+### Quickselect y problemas Top-K — completado
+- [Teoría](python/ordenamiento-y-busqueda-top-k/teoria/ordenamiento-y-busqueda-top-k.md) e [implementación](python/ordenamiento-y-busqueda-top-k/ordenamiento_y_busqueda_top_k.py).
+- Ejercicios: [215 — Kth Largest Element in an Array](python/ordenamiento-y-busqueda-top-k/ejercicios/kth_largest_element_in_an_array_leetcode.py), [347 — Top K Frequent Elements](python/ordenamiento-y-busqueda-top-k/ejercicios/top_k_frequent_elements_leetcode.py), [703 — Kth Largest Element in a Stream](python/ordenamiento-y-busqueda-top-k/ejercicios/kth_largest_element_in_a_stream_leetcode.py), [973 — K Closest Points to Origin](python/ordenamiento-y-busqueda-top-k/ejercicios/k_closest_points_to_origin_leetcode.py).
 
 ### Complejidad algorítmica y Big O — material existente
 - [Teoría](python/complejidad-algoritmica/teoria/complejidad-algoritmica.md) y [referencia gráfica](python/complejidad-algoritmica/recursos/big-o-cheatsheet.pdf)

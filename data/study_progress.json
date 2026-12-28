@@ -65,6 +65,12 @@
       "title": "Ordenamiento Clásico: Merge Sort, Quick Sort y Counting Sort en Python",
       "language": "python",
       "date": "2026-12-28"
+    },
+    {
+      "slug": "ordenamiento-y-busqueda-top-k",
+      "title": "Quickselect y Problemas Top-K / K-th Element en Python",
+      "language": "python",
+      "date": "2026-12-28"
     }
   ]
 }

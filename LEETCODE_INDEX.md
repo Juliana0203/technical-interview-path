@@ -170,6 +170,19 @@ solución de la sección de BST. El espacio excluye la salida salvo indicación.
 En 1122, `n` y `m` son las longitudes de `arr1` y `arr2`, y `K = 1001`;
 el espacio excluye la lista de salida.
 
+## Quickselect y Top-K
+
+| # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
+|---|---|---|---|---|
+| 215. Kth Largest Element in an Array | Medium | Quickselect aleatorizado, tres vías | O(n) esperado, O(n²) peor / O(n) | [Python](python/ordenamiento-y-busqueda-top-k/ejercicios/kth_largest_element_in_an_array_leetcode.py) |
+| 347. Top K Frequent Elements | Medium | Frecuencias y cubetas | O(n) esperado / O(n) | [Python](python/ordenamiento-y-busqueda-top-k/ejercicios/top_k_frequent_elements_leetcode.py) |
+| 703. Kth Largest Element in a Stream | Easy | Min-heap de tamaño k | Inicialización O(n log(k + 1)), `add` O(log(k + 1)) / O(k) | [Python](python/ordenamiento-y-busqueda-top-k/ejercicios/kth_largest_element_in_a_stream_leetcode.py) |
+| 973. K Closest Points to Origin | Medium | Max-heap de tamaño k | O(n log(k + 1)) para k >= 1 / O(k) | [Python](python/ordenamiento-y-busqueda-top-k/ejercicios/k_closest_points_to_origin_leetcode.py) |
+
+El problema 973 valida las coordenadas en O(n), incluso para k = 0. Los
+problemas 215 y 703 también aparecen con otra implementación en la sección
+de heaps. Las complejidades excluyen la salida salvo indicación contraria.
+
 ## Heaps y colas de prioridad
 
 | # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
