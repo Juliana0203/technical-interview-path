@@ -71,6 +71,12 @@
       "title": "Quickselect y Problemas Top-K / K-th Element en Python",
       "language": "python",
       "date": "2026-12-28"
+    },
+    {
+      "slug": "intervalos-y-sweep-line",
+      "title": "Manejo de Intervalos y Sweep Line en Python",
+      "language": "python",
+      "date": "2026-12-30"
     }
   ]
 }

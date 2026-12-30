@@ -81,6 +81,7 @@ Busca con `Ctrl+F` por cualquiera de estas palabras clave y abre la carpeta del 
 | Montículos, heaps, colas de prioridad, priority queues | [Heaps](python/heaps-y-priority-queues/) |
 | Ordenamiento, sorting, merge sort, quick sort, counting sort | [Ordenamiento clásico](python/algoritmos-ordenamiento-clasicos/) |
 | Selección, quickselect, top-k, k-ésimo mayor, kth largest, heap | [Quickselect y Top-K](python/ordenamiento-y-busqueda-top-k/) |
+| Intervalos, intervals, sweep line, merge intervals, solapamientos | [Intervalos y Sweep Line](python/intervalos-y-sweep-line/) |
 | Grafos, graphs, búsqueda en profundidad y anchura, DFS, BFS | [Grafos](python/grafos-representacion-dfs-bfs/) |
 
 La **programación dinámica (dynamic programming)** y otros patrones figuran
@@ -153,7 +154,7 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 | 15 | [Montículos y colas de prioridad (Heaps and Priority Queues)](python/heaps-y-priority-queues/) | Completado |
 | 16 | [Algoritmos de ordenamiento clásicos (Sorting Algorithms)](python/algoritmos-ordenamiento-clasicos/) | Completado |
 | 17 | [Quickselect y problemas Top-K](python/ordenamiento-y-busqueda-top-k/) | Completado |
-| 18 | Intervalos y barrido de línea (Intervals and Sweep Line) | Pendiente |
+| 18 | [Intervalos y barrido de línea (Intervals and Sweep Line)](python/intervalos-y-sweep-line/) | Completado |
 
 ### Fase 4: Grafos, tries y recursividad | Graphs, Tries and Recursion
 
@@ -212,6 +213,10 @@ Guía de estructuras de datos, algoritmos y entrevistas técnicas en Python | Py
 ### Quickselect y problemas Top-K — completado
 - [Teoría](python/ordenamiento-y-busqueda-top-k/teoria/ordenamiento-y-busqueda-top-k.md) e [implementación](python/ordenamiento-y-busqueda-top-k/ordenamiento_y_busqueda_top_k.py).
 - Ejercicios: [215 — Kth Largest Element in an Array](python/ordenamiento-y-busqueda-top-k/ejercicios/kth_largest_element_in_an_array_leetcode.py), [347 — Top K Frequent Elements](python/ordenamiento-y-busqueda-top-k/ejercicios/top_k_frequent_elements_leetcode.py), [703 — Kth Largest Element in a Stream](python/ordenamiento-y-busqueda-top-k/ejercicios/kth_largest_element_in_a_stream_leetcode.py), [973 — K Closest Points to Origin](python/ordenamiento-y-busqueda-top-k/ejercicios/k_closest_points_to_origin_leetcode.py).
+
+### Intervalos y barrido de línea (Intervals and Sweep Line) — completado
+- [Teoría](python/intervalos-y-sweep-line/teoria/intervalos-y-sweep-line.md) e [implementación](python/intervalos-y-sweep-line/intervalos_y_sweep_line.py).
+- Ejercicios: [56 — Merge Intervals](python/intervalos-y-sweep-line/ejercicios/merge_intervals_leetcode.py), [57 — Insert Interval](python/intervalos-y-sweep-line/ejercicios/insert_interval_leetcode.py), [435 — Non-overlapping Intervals](python/intervalos-y-sweep-line/ejercicios/non_overlapping_intervals_leetcode.py), [986 — Interval List Intersections](python/intervalos-y-sweep-line/ejercicios/interval_list_intersections_leetcode.py).
 
 ### Complejidad algorítmica y Big O — material existente
 - [Teoría](python/complejidad-algoritmica/teoria/complejidad-algoritmica.md) y [referencia gráfica](python/complejidad-algoritmica/recursos/big-o-cheatsheet.pdf)

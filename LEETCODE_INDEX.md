@@ -191,6 +191,19 @@ de heaps. Las complejidades excluyen la salida salvo indicación contraria.
 | 703. Kth Largest Element in a Stream | Easy | Min-heap de tamaño `k` | Inicio: O(n log(k + 1)); `add`: O(log(k + 1)) / O(k) de almacenamiento | [Python](python/heaps-y-priority-queues/ejercicios/kth-largest-element-in-a-stream_leetcode.py) |
 | 1046. Last Stone Weight | Easy | Max-heap mediante valores negados | O(n log(n + 1)) / O(n) | [Python](python/heaps-y-priority-queues/ejercicios/last-stone-weight_leetcode.py) |
 
+## Intervalos y Sweep Line
+
+| # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
+|---|---|---|---|---|
+| 56. Merge Intervals | Medium | Ordenar por inicio y fusionar | O(n log n) / O(n) | [Python](python/intervalos-y-sweep-line/ejercicios/merge_intervals_leetcode.py) |
+| 57. Insert Interval | Medium | Recorrido lineal en tres fases | O(n) / O(n), incluida la salida | [Python](python/intervalos-y-sweep-line/ejercicios/insert_interval_leetcode.py) |
+| 435. Non-overlapping Intervals | Medium | Greedy por final más temprano | O(n log n) / O(n) | [Python](python/intervalos-y-sweep-line/ejercicios/non_overlapping_intervals_leetcode.py) |
+| 986. Interval List Intersections | Medium | Dos punteros sobre listas ordenadas | O(m + n) / O(1) auxiliar | [Python](python/intervalos-y-sweep-line/ejercicios/interval_list_intersections_leetcode.py) |
+
+El problema 986 usa O(r) para almacenar `r` intervalos de salida; `m` y `n`
+son las longitudes de las listas de entrada. El problema 435 permite que los
+intervalos se toquen sin considerarlos solapados.
+
 ## Grafos, DFS y BFS
 
 | # y nombre del problema | Dificultad | Patrón / enfoque | Tiempo / espacio | Solución |
